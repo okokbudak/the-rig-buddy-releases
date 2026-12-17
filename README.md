@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/okokbudak/the-rig-buddy-releases/releases/latest"><b>⬇ Download here</b></a>
-  &nbsp;·&nbsp; Windows 10 / 11 (64-bit) &nbsp;·&nbsp; free updates built in
+  &nbsp;·&nbsp; Windows 10 / 11 (64-bit) &nbsp;·&nbsp; free &nbsp;·&nbsp; <a href="LICENSE">licence</a>
 </p>
 
 <p align="center">
@@ -62,11 +62,12 @@ Once installed, the app updates itself: you never need to come back here for a n
    The installer is not signed with a paid certificate yet, so Windows does not know the publisher; the app is
    safe to run. You may see this again for a new version you download by hand (updates from inside the app do not
    ask).
-3. Choose the folder (the default, in your user folder, needs no administrator rights) and click **Install**.
-4. The installer puts the Rig Buddy telemetry plugin into every ETS2 and ATS it finds through Steam
+3. Read and accept the licence agreement (from version 0.1.9 on).
+4. Choose the folder (the default, in your user folder, needs no administrator rights) and click **Install**.
+5. The installer puts the Rig Buddy telemetry plugin into every ETS2 and ATS it finds through Steam
    (`bin\win_x64\plugins`). If a game lives in a folder only administrators may change (such as Program Files),
    Windows asks once for permission.
-5. If Windows Firewall asks whether The Rig Buddy may use your networks, **allow private networks**: this is how
+6. If Windows Firewall asks whether The Rig Buddy may use your networks, **allow private networks**: this is how
    your mobile devices reach the PC.
 
 The app starts, and opens with a shortcut on the desktop and in the Start menu from then on.
@@ -175,6 +176,12 @@ The maps built from your game stay in the *Map files* folder until you delete it
 | **"No map file"** | The map is still being built (see the events), or the *Game folder* is wrong. |
 | **The game crashes at start** | Try once without other plugins or graphics mods in `bin\win_x64` to find the one at fault. |
 | **Anything else** | *Overview → Open logs*, and send the latest log with what happened. |
+
+## Licence
+
+The Rig Buddy is free to use and proprietary: see the [licence agreement](LICENSE). It is built with open-source components, credited with
+their licences in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). From version 0.1.9 on, the installer shows the
+agreement for you to accept, and puts both files in the installation folder (under `resources`).
 
 ## Network
 
