@@ -1,97 +1,186 @@
 THE RIG BUDDY - END USER LICENCE AGREEMENT
 
+Licence version 1.0 - effective 18 December 2026
+SPDX-License-Identifier: LicenseRef-TheRigBuddy-Proprietary
 Copyright (C) 2026 Orhan Kökbudak. All rights reserved.
 
-This agreement is between you and Orhan Kökbudak ("the licensor") and covers The Rig Buddy: the Windows
+This agreement is made in Turkish. This English text is a translation provided for convenience; if it differs from
+the Turkish text, the Turkish text prevails, unless mandatory law requires otherwise.
+
+1. THE PARTIES, THE SOFTWARE AND ACCEPTANCE
+
+This agreement is between you and Orhan Kökbudak ("the licensor"). It covers The Rig Buddy: the Windows
 application, its installer, its game plugin, the mobile app, their updates and their documentation ("the
-Software"). By installing or using the Software you accept this agreement. If you do not accept it, do not install
-or use the Software.
+Software").
 
-1. LICENCE
+You accept this agreement by choosing "I accept" (or its equivalent) in the installer or in the app. The Software
+keeps the version of the agreement you accepted and the date, on your own device only. If you do not accept it, do
+not install or use the Software.
 
-The licensor grants you a personal, non-exclusive, non-transferable, revocable licence to install and use the
-Software, free of charge, on computers and mobile devices you own or control, for your own use.
+2. LICENCE
 
-The Software is free for now. The licensor may later offer paid versions, paid features or subscriptions. Any
-payment will only ever be asked for under terms you see and accept before you pay; it does not apply to what you
-already use for free under this agreement.
+As long as you comply with this agreement, the licensor grants you a personal, non-exclusive, non-transferable,
+non-sublicensable licence, revocable only as section 14 allows, to install and use the Software on computers and
+mobile devices you own or control.
 
-2. WHAT YOU MAY NOT DO
+The Software is free of charge for now. Free of charge does not mean open source: the source code of the Software
+is not published and no right to it is granted. The licensor may later offer paid versions, paid features or
+subscriptions; any payment will only be asked for under terms you see and accept before you pay, and never for what
+you already use for free under this agreement.
 
-Except where the law allows it regardless of this agreement, you may not:
+3. PERSONAL AND COMMERCIAL USE
+
+You may use the Software for your own purposes. This includes showing it in live streams, videos, screenshots and
+other content you make, even when that content earns you money, as long as you do not present the Software as your
+own.
+
+Any other commercial use needs the licensor's prior written permission. Examples: installing it on computers or
+devices of a simulation centre, gaming café, school or event that the public or customers use; renting out devices
+that run it; offering it as part of a paid product or service; installing it for others for a fee.
+
+4. WHAT YOU MAY NOT DO
+
+Except where mandatory law allows it regardless of this agreement (for example the uses that Article 38 of the
+Turkish Law on Intellectual and Artistic Works No. 5846, or the law of your country, permits without the right
+holder's consent, such as making a backup copy or achieving interoperability), you may not:
 - sell, rent, lend, sublicense or otherwise distribute the Software, or offer it for download anywhere other than
-  the licensor's own pages;
+  the official channels in section 16;
 - copy the Software other than to install and use it as this agreement allows;
 - modify, translate, decompile, disassemble or reverse engineer the Software, or make works based on it;
+- make, use or distribute modified builds of the Software, or present it, in whole or in part, under another name or
+  as your own work;
+- get around or disable the Software's licence acceptance, its update checks, its pairing approval or other
+  protections in it;
 - remove or change any copyright notice, licence text or trademark in the Software;
 - use the Software in a way that breaks the law or the rights of others.
 
-3. OWNERSHIP
+GitHub's terms of service may let you view or fork the public download repository on GitHub. That gives you no
+other right in the Software.
 
-The Software is licensed, not sold. The licensor owns all rights in it, including its source code, which is not
-published. Everything not expressly granted in this agreement is reserved.
+5. OWNERSHIP
 
-4. OPEN-SOURCE COMPONENTS
+The Software is licensed, not sold. The licensor owns all rights in the Software, including its source code, its
+design and its name, except for the third-party parts in sections 6 and 7, which belong to their own right holders.
+Every right not expressly granted in this agreement is reserved.
+
+6. OPEN-SOURCE COMPONENTS
 
 The Software includes open-source components, listed with their licences in THIRD-PARTY-NOTICES.md (beside the
-installed application and on the download page). Those components are covered by their own licences, and nothing
-in this agreement limits your rights under them.
+installed application and on the download page). Those components are covered by their own licences, and nothing in
+this agreement limits your rights under them.
 
-5. YOUR GAMES
+7. YOUR GAMES AND THEIR CONTENT
 
-The Software works with Euro Truck Simulator 2 and American Truck Simulator. You need your own legitimate copy of
-the game. The Software reads your installed game's files and save games on your own computer to build its maps and
-show your data; no game content is distributed with it. The installer adds the Software's telemetry plugin to the
-games it finds, and uninstalling removes it.
+The Software works with Euro Truck Simulator 2 and American Truck Simulator. You need your own legitimate copy of the
+game. The Software reads your installed game's files and your save games on your own computer to build its maps and
+show your data; it does not change your save games, and no game content is distributed with it. The installer adds
+the Software's telemetry plugin to the games it finds, and uninstalling removes it; the Software does not touch any
+other file in the game's plugin folder.
+
+The games, their maps, models, textures, sounds and other content belong to SCS Software and its licensors. This
+agreement gives you no right in that content. Maps and other data the Software builds from your game are for your
+own use with the Software on your own devices; do not distribute them. You must follow the game's own licence
+agreement and the terms of the store you bought it from.
 
 The Rig Buddy is not affiliated with, endorsed by or sponsored by SCS Software. Euro Truck Simulator 2 and American
 Truck Simulator are trademarks of SCS Software. All other trademarks belong to their owners.
 
-6. YOUR DATA
+8. FOR SIMULATION ONLY
 
-The Software has no account and sends nothing about you, your computer or your games to the licensor or to anyone
-else. Your data stays on your computer and moves only between it and the mobile devices you connect on your own
-network. The Software goes online only to check for and download its updates, and, while you listen to the
-in-game radio, to read the song title from the radio station's stream.
+The Software is made for use with truck simulation games only. Its maps, routes, speed limits, warnings and other
+information come from the game and may be wrong. Do not use the Software, or any information from it, to drive or
+navigate a real vehicle, or for any purpose where an error could cause injury, death, or damage to property. Do not
+use the mobile app while driving a real vehicle.
 
-7. UPDATES
+9. YOUR NETWORK AND DEVICES
 
-The Software checks for updates and may download and install them. An update is covered by this agreement unless
-it comes with its own terms.
+While it runs, the Windows application offers its services to mobile devices on your local network (TCP ports 62840
+and 62843, UDP port 62846). Use it only on networks you trust, such as your home network, and do not make these
+ports reachable from the internet (for example by port forwarding). A new mobile device is paired only after you
+allow it in the Windows application; allow only your own devices, because a paired device can see the game data the
+Software shows, press keys in the game through its button box and control your music player. You can remove every
+pairing in the application at any time. You are responsible for the security of your computer, your devices and
+your network.
 
-8. NO WARRANTY
+10. YOUR DATA AND PRIVACY
 
-The Software is provided "as is", without warranty of any kind, express or implied, including the warranties of
-merchantability, fitness for a particular purpose and non-infringement, to the extent the law allows. The licensor
+The Software has no accounts and sends no personal data to the licensor; the licensor does not receive or keep
+your data. Your data, such as your settings, the paired devices and the maps built from your game, stays on your
+computer and moves only between it and the mobile devices you pair on your own network. Your data is yours.
+
+The Software connects to the internet only to:
+- check for and download its updates from GitHub (GitHub, Inc. sees your IP address and technical data of the
+  request, under its own privacy statement);
+- read the song title from an internet radio station's stream while you listen to it in the game (the station sees
+  your IP address).
+
+The Privacy Policy (PRIVACY.md, on the download page) explains this in detail. The Software reads your save games
+but does not change them; still, keep backups of your save games and other important data.
+
+11. UPDATES AND SUPPORT
+
+The Windows application checks for updates and may download and install them automatically; you can check for
+updates yourself in its settings. Each update is covered by the version of this agreement that comes with it.
+
+The licensor has no obligation to provide updates, fixes, support or maintenance, to keep the Software compatible
+with any game version, mod, device or network, or to keep developing or distributing it. The licensor may stop
+developing or distributing the Software at any time.
+
+12. NO WARRANTY
+
+To the extent the law allows, the Software is provided "as is", without warranty of any kind, express or implied,
+including the warranties of merchantability, fitness for a particular purpose and non-infringement. The licensor
 does not promise that the Software will be free of errors or will work with every game version, mod, device or
-network. A game update may stop the Software from working until it is updated.
+network; a game update may stop it from working until it is updated. Nothing in this agreement limits the rights a
+consumer has under mandatory law.
 
-9. LIMITATION OF LIABILITY
+13. LIABILITY
 
-To the extent the law allows, the licensor is not liable for any indirect, incidental, special or consequential
-damages, or for loss of data, saves, profits or use, arising from the Software or its use, even if advised of their
-possibility. Where liability cannot be excluded, it is limited to the amount you paid for the Software, if any.
-Nothing in this agreement limits liability that cannot be limited by law.
+To the extent the law allows, the licensor is not liable for indirect, incidental, special or consequential damages,
+or for loss of data, save games, profits or use, arising from the Software or its use.
 
-10. TERMINATION
+Nothing in this agreement excludes or limits liability for intent or gross negligence (Article 115 of the Turkish
+Code of Obligations No. 6098), for death or personal injury, or any other liability that cannot be excluded or
+limited under mandatory law.
 
-This agreement lasts until it ends. It ends automatically if you break it. You may end it at any time by
-uninstalling the Software. When it ends, you must stop using the Software and remove it. Sections 3, 4, 8, 9 and 11
-survive the end of this agreement.
+14. TERMINATION
 
-11. LAW AND COURTS
+You may end this agreement at any time by uninstalling the Software.
 
-This agreement is governed by the laws of the Republic of Türkiye. Disputes are settled by the courts of the
-Republic of Türkiye. If you are a consumer, this does not take away any protection given to you by the mandatory
-law of the country you live in.
+If you materially breach this agreement, the licensor may end your licence by notice. Where the breach can be put
+right, the licensor will first give you notice and at least 15 days to put it right. A breach of section 4 by
+distributing the Software, by making or distributing modified builds, or by getting around its protections cannot
+be put right, and ends your licence at once.
 
-12. GENERAL
+When this agreement ends, you must stop using the Software and uninstall it. Sections 5, 6, 7, 12, 13, 15 and 17
+survive its end.
 
-If any part of this agreement is found unenforceable, the rest stays in force. The licensor may change this
-agreement for future versions of the Software; the version that comes with a release applies to that release.
-This agreement is the whole agreement between you and the licensor about the Software.
+15. LAW AND COURTS
 
-This agreement is made in Turkish. The texts in other languages, this one included, are translations provided for
-convenience. If a translation differs from the Turkish text, the Turkish text prevails.
+This agreement is governed by the laws of the Republic of Türkiye, excluding their conflict-of-laws rules. Disputes
+are settled by the courts and enforcement offices of the Republic of Türkiye.
 
-Questions: through the download page, https://github.com/okokbudak/the-rig-buddy-releases
+If you are a consumer, this section does not take away the protection given to you by the mandatory law of the
+country where you live, or your right to apply to the consumer bodies and courts that law makes competent. In
+Türkiye these are the consumer arbitration committees and consumer courts under the Law on Consumer Protection No.
+6502.
+
+16. OFFICIAL CHANNELS
+
+The official channels for the Software are the download page,
+https://github.com/okokbudak/the-rig-buddy-releases, the Software's own update function and app stores the licensor
+announces on that page. Copies from anywhere else may be altered or unsafe.
+
+17. CHANGES AND GENERAL TERMS
+
+The licensor may change this agreement for future versions of the Software. A changed agreement has a new version
+number and date, and the Software shows it and asks you to accept it before you use the version it comes with; if
+you do not accept it, do not use that version. A version you already accepted keeps applying to the versions of the
+Software that came with it.
+
+If any part of this agreement is found unenforceable, the rest stays in force. If the licensor does not enforce a
+right, that does not waive it. You may not transfer this agreement; the licensor may transfer it to whoever takes over
+its rights in the Software. This agreement is the whole agreement between you and the licensor about the Software.
+
+Questions, notices and requests: through the download page,
+https://github.com/okokbudak/the-rig-buddy-releases (Issues).

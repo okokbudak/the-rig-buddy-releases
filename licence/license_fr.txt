@@ -1,105 +1,198 @@
 THE RIG BUDDY - CONTRAT DE LICENCE UTILISATEUR FINAL
 
+Version de la licence 1.0 - en vigueur depuis le 18 décembre 2026
+SPDX-License-Identifier: LicenseRef-TheRigBuddy-Proprietary
 Copyright (C) 2026 Orhan Kökbudak. Tous droits réservés.
 
-Le présent contrat est conclu entre vous et Orhan Kökbudak (« le concédant ») et couvre The Rig Buddy : l'application
-Windows, le programme d'installation, le plugin de jeu, l'application mobile, leurs mises à jour et leur
-documentation (« le Logiciel »). En installant ou en utilisant le Logiciel, vous acceptez le présent contrat. Si
-vous ne l'acceptez pas, n'installez pas et n'utilisez pas le Logiciel.
+Ce contrat est conclu en turc. Ce texte français est une traduction fournie pour plus de commodité ; s'il diffère du
+texte turc, le texte turc prévaut, sauf si la loi impérative en dispose autrement.
 
-1. LICENCE
+1. LES PARTIES, LE LOGICIEL ET L'ACCEPTATION
 
-Le concédant vous accorde une licence personnelle, non exclusive, non transférable et révocable d'installer et
-d'utiliser le Logiciel, gratuitement, sur les ordinateurs et appareils mobiles que vous possédez ou contrôlez, pour
-votre propre usage.
+Ce contrat est conclu entre vous et Orhan Kökbudak (« le concédant »). Il couvre The Rig Buddy : l'application
+Windows, son programme d'installation, son plugin pour le jeu, l'application mobile, leurs mises à jour et leur
+documentation (« le Logiciel »).
 
-Le Logiciel est gratuit pour l'instant. Le concédant pourra proposer à l'avenir des versions payantes, des
-fonctionnalités payantes ou des abonnements. Tout paiement ne sera demandé qu'à des conditions que vous verrez et
-accepterez avant de payer ; il ne s'applique pas à ce que vous utilisez déjà gratuitement en vertu du présent
-contrat.
+Vous acceptez ce contrat en choisissant « J'accepte » (ou son équivalent) dans le programme d'installation ou dans
+l'application. Le Logiciel conserve la version du contrat que vous avez acceptée et la date, uniquement sur votre
+propre appareil. Si vous ne l'acceptez pas, n'installez pas et n'utilisez pas le Logiciel.
 
-2. CE QUE VOUS NE POUVEZ PAS FAIRE
+2. LICENCE
 
-Sauf lorsque la loi l'autorise indépendamment du présent contrat, vous ne pouvez pas :
-- vendre, louer, prêter, concéder en sous-licence ou distribuer de toute autre manière le Logiciel, ni le proposer
-  au téléchargement ailleurs que sur les propres pages du concédant ;
-- copier le Logiciel, sauf pour l'installer et l'utiliser comme le permet le présent contrat ;
-- modifier, traduire, décompiler, désassembler ou faire de l'ingénierie inverse du Logiciel, ni créer des œuvres
-  fondées sur celui-ci ;
-- supprimer ou modifier les mentions de droits d'auteur, textes de licence ou marques du Logiciel ;
-- utiliser le Logiciel d'une manière contraire à la loi ou aux droits d'autrui.
+Tant que vous respectez ce contrat, le concédant vous accorde une licence personnelle, non exclusive, non cessible,
+sans droit de sous-licence et révocable uniquement dans les cas prévus à la section 14, pour installer et utiliser le
+Logiciel sur des ordinateurs et appareils mobiles qui vous appartiennent ou dont vous avez le contrôle.
 
-3. PROPRIÉTÉ
+Le Logiciel est gratuit pour le moment. Gratuit ne veut pas dire open source : le code source du Logiciel n'est pas
+publié et aucun droit sur celui-ci n'est accordé. Le concédant pourra plus tard proposer des versions payantes, des
+fonctions payantes ou des abonnements ; tout paiement ne sera demandé qu'à des conditions que vous voyez et acceptez
+avant de payer, et jamais pour ce que vous utilisez déjà gratuitement en vertu de ce contrat.
 
-Le Logiciel est concédé sous licence, et non vendu. Tous les droits sur le Logiciel, y compris son code source, qui
-n'est pas publié, appartiennent au concédant. Tous les droits qui ne sont pas expressément accordés par le présent
-contrat sont réservés.
+3. UTILISATION PERSONNELLE ET COMMERCIALE
 
-4. COMPOSANTS OPEN SOURCE
+Vous pouvez utiliser le Logiciel pour vos propres besoins. Cela comprend le fait de le montrer dans des diffusions en
+direct, des vidéos, des captures d'écran et d'autres contenus que vous créez, même lorsque ces contenus vous
+rapportent de l'argent, à condition de ne pas présenter le Logiciel comme le vôtre.
+
+Toute autre utilisation commerciale nécessite l'autorisation écrite préalable du concédant. Exemples : l'installer
+sur les ordinateurs ou appareils d'un centre de simulation, d'une salle de jeux, d'une école ou d'un événement
+utilisés par le public ou par des clients ; louer des appareils qui l'exécutent ; le proposer dans le cadre d'un
+produit ou service payant ; l'installer pour d'autres personnes contre rémunération.
+
+4. CE QUE VOUS NE POUVEZ PAS FAIRE
+
+Sauf lorsque la loi impérative le permet indépendamment de ce contrat (par exemple les utilisations que l'article 38
+de la loi turque n° 5846 sur les œuvres intellectuelles et artistiques, ou la loi de votre pays, autorise sans le
+consentement du titulaire des droits, comme faire une copie de sauvegarde ou assurer l'interopérabilité), vous ne
+pouvez pas :
+- vendre, louer, prêter, sous-licencier ou distribuer autrement le Logiciel, ni le proposer au téléchargement
+  ailleurs que sur les canaux officiels de la section 16 ;
+- copier le Logiciel, sauf pour l'installer et l'utiliser comme ce contrat le permet ;
+- modifier, traduire, décompiler, désassembler le Logiciel ou en faire de l'ingénierie inverse, ni créer des œuvres
+  fondées sur lui ;
+- créer, utiliser ou distribuer des versions modifiées du Logiciel, ni le présenter, en tout ou en partie, sous un
+  autre nom ou comme votre propre œuvre ;
+- contourner ou désactiver l'acceptation de la licence, les vérifications de mise à jour, l'autorisation
+  d'appairage ou d'autres protections du Logiciel ;
+- supprimer ou modifier les mentions de droit d'auteur, les textes de licence ou les marques du Logiciel ;
+- utiliser le Logiciel d'une manière qui enfreint la loi ou les droits d'autrui.
+
+Les conditions d'utilisation de GitHub peuvent vous permettre de consulter le dépôt public de téléchargement sur
+GitHub ou d'en faire un fork. Cela ne vous donne aucun autre droit sur le Logiciel.
+
+5. PROPRIÉTÉ
+
+Le Logiciel est concédé sous licence, non vendu. Tous les droits sur le Logiciel, y compris son code source, sa
+conception et son nom, appartiennent au concédant, à l'exception des éléments de tiers visés aux sections 6 et 7, qui
+appartiennent à leurs propres titulaires. Tous les droits qui ne sont pas expressément accordés par ce contrat sont
+réservés.
+
+6. COMPOSANTS OPEN SOURCE
 
 Le Logiciel comprend des composants open source, énumérés avec leurs licences dans THIRD-PARTY-NOTICES.md (à côté de
 l'application installée et sur la page de téléchargement). Ces composants sont régis par leurs propres licences, et
-rien dans le présent contrat ne limite les droits qu'elles vous confèrent.
+rien dans ce contrat ne limite les droits que vous tenez de celles-ci.
 
-5. VOS JEUX
+7. VOS JEUX ET LEUR CONTENU
 
-Le Logiciel fonctionne avec Euro Truck Simulator 2 et American Truck Simulator. Vous avez besoin de votre propre
-copie légitime du jeu. Le Logiciel lit les fichiers du jeu installé et vos sauvegardes sur votre propre ordinateur
-pour construire ses cartes et afficher vos données ; aucun contenu du jeu n'est distribué avec lui. Le programme
-d'installation ajoute le plugin de télémétrie du Logiciel aux jeux qu'il trouve, et la désinstallation le retire.
+Le Logiciel fonctionne avec Euro Truck Simulator 2 et American Truck Simulator. Vous avez besoin de votre propre copie
+légitime du jeu. Le Logiciel lit les fichiers du jeu installé et vos sauvegardes sur votre propre ordinateur pour
+créer ses cartes et afficher vos données ; il ne modifie pas vos sauvegardes et aucun contenu du jeu n'est distribué
+avec lui. Le programme d'installation ajoute le plugin de télémétrie du Logiciel aux jeux qu'il trouve, et la
+désinstallation le supprime ; le Logiciel ne touche à aucun autre fichier du dossier des plugins du jeu.
+
+Les jeux, leurs cartes, modèles, textures, sons et autres contenus appartiennent à SCS Software et à ses concédants.
+Ce contrat ne vous donne aucun droit sur ce contenu. Les cartes et autres données que le Logiciel crée à partir de
+votre jeu sont destinées à votre propre usage avec le Logiciel sur vos propres appareils ; ne les distribuez pas.
+Vous devez respecter le contrat de licence du jeu lui-même et les conditions de la boutique où vous l'avez acheté.
 
 The Rig Buddy n'est ni affilié à SCS Software, ni approuvé ou parrainé par elle. Euro Truck Simulator 2 et American
-Truck Simulator sont des marques de SCS Software. Toutes les autres marques appartiennent à leurs propriétaires.
+Truck Simulator sont des marques de SCS Software. Toutes les autres marques appartiennent à leurs titulaires.
 
-6. VOS DONNÉES
+8. POUR LA SIMULATION UNIQUEMENT
 
-Le Logiciel n'a pas de compte et n'envoie rien vous concernant, ni votre ordinateur ni vos jeux, au concédant ou à
-qui que ce soit. Vos données restent sur votre ordinateur et ne circulent qu'entre celui-ci et les appareils mobiles
-que vous connectez sur votre propre réseau. Le Logiciel ne se connecte à Internet que pour rechercher et télécharger
-ses mises à jour et, lorsque vous écoutez la radio du jeu, pour lire le titre de la chanson dans le flux de la
-station de radio.
+Le Logiciel est conçu pour être utilisé uniquement avec des jeux de simulation de camions. Ses cartes, itinéraires,
+limitations de vitesse, alertes et autres informations proviennent du jeu et peuvent être erronés. N'utilisez pas le
+Logiciel, ni aucune information qui en provient, pour conduire un véhicule réel ou naviguer avec lui, ni à des fins
+où une erreur pourrait causer des blessures, la mort ou des dommages matériels. N'utilisez pas l'application mobile
+en conduisant un véhicule réel.
 
-7. MISES À JOUR
+9. VOTRE RÉSEAU ET VOS APPAREILS
 
-Le Logiciel recherche des mises à jour et peut les télécharger et les installer. Une mise à jour est régie par le
-présent contrat, sauf si elle est accompagnée de ses propres conditions.
+Tant qu'elle fonctionne, l'application Windows offre ses services aux appareils mobiles de votre réseau local
+(ports TCP 62840 et 62843, port UDP 62846). Utilisez-la uniquement sur des réseaux de confiance, comme votre réseau
+domestique, et ne rendez pas ces ports accessibles depuis internet (par exemple par une redirection de ports). Un
+nouvel appareil mobile n'est appairé qu'après que vous l'avez autorisé dans l'application Windows ; n'autorisez que
+vos propres appareils, car un appareil appairé peut voir les données du jeu que le Logiciel affiche, appuyer sur
+des touches dans le jeu via sa boîte à boutons et contrôler votre lecteur de musique. Vous pouvez supprimer tous
+les appairages dans l'application à tout moment. Vous êtes responsable de la sécurité de votre ordinateur, de vos
+appareils et de votre réseau.
 
-8. ABSENCE DE GARANTIE
+10. VOS DONNÉES ET LA CONFIDENTIALITÉ
 
-Le Logiciel est fourni « tel quel », sans garantie d'aucune sorte, expresse ou implicite, y compris les garanties de
-qualité marchande, d'adéquation à un usage particulier et d'absence de contrefaçon, dans la mesure permise par la
-loi. Le concédant ne garantit pas que le Logiciel sera exempt d'erreurs ni qu'il fonctionnera avec toutes les
-versions du jeu, mods, appareils ou réseaux. Une mise à jour du jeu peut empêcher le Logiciel de fonctionner jusqu'à
-sa propre mise à jour.
+Le Logiciel n'a pas de comptes et n'envoie aucune donnée personnelle au concédant ; le concédant ne reçoit ni ne
+conserve vos données. Vos données, comme vos réglages, les appareils appairés et les cartes créées à partir de votre
+jeu, restent sur votre ordinateur et ne circulent qu'entre lui et les appareils mobiles que vous appairez sur votre
+propre réseau. Vos données vous appartiennent.
 
-9. LIMITATION DE RESPONSABILITÉ
+Le Logiciel ne se connecte à internet que pour :
+- vérifier et télécharger ses mises à jour sur GitHub (GitHub, Inc. voit votre adresse IP et les données techniques
+  de la requête, selon sa propre déclaration de confidentialité) ;
+- lire le titre de la chanson dans le flux d'une radio internet pendant que vous l'écoutez dans le jeu (la station
+  voit votre adresse IP).
 
-Dans la mesure permise par la loi, le concédant n'est pas responsable des dommages indirects, accessoires,
-spéciaux ou consécutifs, ni de la perte de données, de sauvegardes, de bénéfices ou d'usage, résultant du Logiciel
-ou de son utilisation, même s'il a été informé de leur possibilité. Lorsque la responsabilité ne peut être exclue,
-elle est limitée au montant que vous avez payé pour le Logiciel, le cas échéant. Rien dans le présent contrat ne
-limite une responsabilité qui ne peut l'être en vertu de la loi.
+La Politique de confidentialité (PRIVACY.md, sur la page de téléchargement) l'explique en détail. Le Logiciel lit vos
+sauvegardes mais ne les modifie pas ; faites néanmoins des copies de sauvegarde de vos parties et de vos autres
+données importantes.
 
-10. RÉSILIATION
+11. MISES À JOUR ET ASSISTANCE
 
-Le présent contrat reste en vigueur jusqu'à ce qu'il prenne fin. Il prend fin automatiquement si vous le violez.
-Vous pouvez y mettre fin à tout moment en désinstallant le Logiciel. Lorsqu'il prend fin, vous devez cesser
-d'utiliser le Logiciel et le supprimer. Les articles 3, 4, 8, 9 et 11 survivent à la fin du présent contrat.
+L'application Windows recherche des mises à jour et peut les télécharger et les installer automatiquement ; vous
+pouvez aussi les rechercher vous-même dans ses réglages. Chaque mise à jour est régie par la version de ce contrat qui
+l'accompagne.
 
-11. DROIT APPLICABLE ET JURIDICTION
+Le concédant n'a aucune obligation de fournir des mises à jour, des corrections, une assistance ou une maintenance,
+de maintenir la compatibilité du Logiciel avec une version du jeu, un mod, un appareil ou un réseau, ni de continuer
+à le développer ou à le distribuer. Le concédant peut cesser de développer ou de distribuer le Logiciel à tout moment.
 
-Le présent contrat est régi par le droit de la République de Turquie. Les litiges sont tranchés par les tribunaux
-de la République de Turquie. Si vous êtes un consommateur, cela ne vous prive d'aucune protection que vous accorde
-la loi impérative du pays où vous résidez.
+12. ABSENCE DE GARANTIE
 
-12. DISPOSITIONS GÉNÉRALES
+Dans la mesure permise par la loi, le Logiciel est fourni « en l'état », sans garantie d'aucune sorte, expresse ou
+implicite, y compris les garanties de qualité marchande, d'adéquation à un usage particulier et d'absence de
+contrefaçon. Le concédant ne promet pas que le Logiciel sera exempt d'erreurs ni qu'il fonctionnera avec toutes les
+versions du jeu, mods, appareils ou réseaux ; une mise à jour du jeu peut l'empêcher de fonctionner jusqu'à sa propre
+mise à jour. Rien dans ce contrat ne limite les droits qu'un consommateur tient de la loi impérative.
 
-Si une disposition du présent contrat est jugée inapplicable, le reste demeure en vigueur. Le concédant peut
-modifier le présent contrat pour les futures versions du Logiciel ; à chaque version s'applique le texte qui
-l'accompagne. Le présent contrat constitue l'intégralité de l'accord entre vous et le concédant concernant le
-Logiciel.
+13. RESPONSABILITÉ
 
-Le présent contrat est conclu en turc. Les textes dans d'autres langues, y compris celui-ci, sont des traductions
-fournies par commodité. En cas de divergence entre une traduction et le texte turc, le texte turc prévaut.
+Dans la mesure permise par la loi, le concédant n'est pas responsable des dommages indirects, accessoires, spéciaux
+ou consécutifs, ni de la perte de données, de sauvegardes, de bénéfices ou d'usage, résultant du Logiciel ou de son
+utilisation.
 
-Questions : via la page de téléchargement, https://github.com/okokbudak/the-rig-buddy-releases
+Rien dans ce contrat n'exclut ni ne limite la responsabilité pour faute intentionnelle ou faute lourde (article 115
+du Code turc des obligations n° 6098), pour décès ou dommage corporel, ni toute autre responsabilité qui ne peut être
+exclue ou limitée en vertu de la loi impérative.
+
+14. RÉSILIATION
+
+Vous pouvez mettre fin à ce contrat à tout moment en désinstallant le Logiciel.
+
+Si vous manquez gravement à ce contrat, le concédant peut mettre fin à votre licence par notification. Si le
+manquement peut être réparé, le concédant vous le notifiera d'abord et vous laissera au moins 15 jours pour y
+remédier. Un manquement à la section 4 consistant à distribuer le Logiciel, à créer ou distribuer des versions
+modifiées ou à contourner ses protections ne peut pas être réparé et met fin à votre licence immédiatement.
+
+À la fin de ce contrat, vous devez cesser d'utiliser le Logiciel et le désinstaller. Les sections 5, 6, 7, 12, 13, 15
+et 17 survivent à sa fin.
+
+15. DROIT APPLICABLE ET TRIBUNAUX
+
+Ce contrat est régi par le droit de la République de Turquie, à l'exclusion de ses règles de conflit de lois. Les
+litiges sont tranchés par les tribunaux et les offices d'exécution de la République de Turquie.
+
+Si vous êtes un consommateur, cette section ne vous prive pas de la protection que vous accorde la loi impérative du
+pays où vous vivez, ni de votre droit de saisir les organismes de consommation et les tribunaux que cette loi rend
+compétents. En Turquie, il s'agit des commissions d'arbitrage de la consommation et des tribunaux de la consommation
+prévus par la loi n° 6502 sur la protection des consommateurs.
+
+16. CANAUX OFFICIELS
+
+Les canaux officiels du Logiciel sont la page de téléchargement,
+https://github.com/okokbudak/the-rig-buddy-releases, la fonction de mise à jour du Logiciel lui-même et les
+boutiques d'applications que le concédant annonce sur cette page. Les copies obtenues ailleurs peuvent être
+modifiées ou dangereuses.
+
+17. MODIFICATIONS ET DISPOSITIONS GÉNÉRALES
+
+Le concédant peut modifier ce contrat pour les versions futures du Logiciel. Un contrat modifié porte un nouveau
+numéro de version et une nouvelle date, et le Logiciel l'affiche et vous demande de l'accepter avant que vous
+n'utilisiez la version avec laquelle il arrive ; si vous ne l'acceptez pas, n'utilisez pas cette version. Une version
+que vous avez déjà acceptée continue de s'appliquer aux versions du Logiciel avec lesquelles elle est arrivée.
+
+Si une partie de ce contrat est jugée inapplicable, le reste demeure en vigueur. Le fait que le concédant n'exerce
+pas un droit ne vaut pas renonciation à ce droit. Vous ne pouvez pas céder ce contrat ; le concédant peut le céder à
+quiconque reprend ses droits sur le Logiciel. Ce contrat constitue l'intégralité de l'accord entre vous et le
+concédant concernant le Logiciel.
+
+Questions, notifications et demandes : via la page de téléchargement,
+https://github.com/okokbudak/the-rig-buddy-releases (Issues).

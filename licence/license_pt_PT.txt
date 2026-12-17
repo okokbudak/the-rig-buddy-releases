@@ -1,99 +1,193 @@
 THE RIG BUDDY - CONTRATO DE LICENÇA DE UTILIZADOR FINAL
 
+Versão da licença 1.0 - em vigor desde 18 de dezembro de 2026
+SPDX-License-Identifier: LicenseRef-TheRigBuddy-Proprietary
 Copyright (C) 2026 Orhan Kökbudak. Todos os direitos reservados.
 
-Este contrato é celebrado entre si e Orhan Kökbudak ("o licenciante") e abrange o The Rig Buddy: a aplicação para
-Windows, o instalador, o plugin do jogo, a aplicação móvel, as respetivas atualizações e documentação ("o
-Software"). Ao instalar ou utilizar o Software, aceita este contrato. Se não o aceitar, não instale nem utilize o
+Este contrato é celebrado em turco. Este texto em português é uma tradução fornecida por conveniência; se divergir do
+texto turco, prevalece o texto turco, salvo se a lei imperativa exigir o contrário.
+
+1. AS PARTES, O SOFTWARE E A ACEITAÇÃO
+
+Este contrato é celebrado entre si e Orhan Kökbudak ("o licenciante"). Abrange o The Rig Buddy: a aplicação para
+Windows, o seu instalador, o seu plugin para o jogo, a aplicação móvel, as respetivas atualizações e documentação
+("o Software").
+
+Aceita este contrato ao escolher "Aceito" (ou equivalente) no instalador ou na aplicação. O Software guarda a versão
+do contrato que aceitou e a data, apenas no seu próprio dispositivo. Se não o aceitar, não instale nem utilize o
 Software.
 
-1. LICENÇA
+2. LICENÇA
 
-O licenciante concede-lhe uma licença pessoal, não exclusiva, intransmissível e revogável para instalar e utilizar
-o Software, gratuitamente, em computadores e dispositivos móveis que possua ou controle, para seu uso próprio.
+Enquanto cumprir este contrato, o licenciante concede-lhe uma licença pessoal, não exclusiva, intransmissível, sem
+direito a sublicenciar e revogável apenas nos termos da secção 14, para instalar e utilizar o Software em
+computadores e dispositivos móveis que lhe pertençam ou que estejam sob o seu controlo.
 
-Por agora, o Software é gratuito. O licenciante poderá, no futuro, oferecer versões pagas, funcionalidades pagas
-ou subscrições. Qualquer pagamento só será pedido em condições que veja e aceite antes de pagar; não se aplica ao
-que já utiliza gratuitamente ao abrigo deste contrato.
+Por agora, o Software é gratuito. Gratuito não significa código aberto: o código-fonte do Software não está
+publicado e não é concedido nenhum direito sobre ele. O licenciante poderá mais tarde oferecer versões pagas,
+funcionalidades pagas ou subscrições; qualquer pagamento só será pedido nos termos que veja e aceite antes de pagar,
+e nunca pelo que já utiliza gratuitamente ao abrigo deste contrato.
 
-2. O QUE NÃO PODE FAZER
+3. UTILIZAÇÃO PESSOAL E COMERCIAL
 
-Exceto quando a lei o permita independentemente deste contrato, não pode:
-- vender, alugar, emprestar, sublicenciar ou distribuir de outra forma o Software, nem disponibilizá-lo para
-  transferência em qualquer local que não as páginas do próprio licenciante;
-- copiar o Software, exceto para o instalar e utilizar conforme este contrato permite;
-- modificar, traduzir, descompilar, desmontar ou fazer engenharia inversa do Software, nem criar obras baseadas
-  nele;
-- remover ou alterar quaisquer avisos de direitos de autor, textos de licença ou marcas do Software;
+Pode utilizar o Software para os seus próprios fins. Isso inclui mostrá-lo em transmissões em direto, vídeos,
+capturas de ecrã e outros conteúdos que crie, mesmo quando esses conteúdos lhe gerem rendimento, desde que não
+apresente o Software como seu.
+
+Qualquer outra utilização comercial requer a autorização prévia e por escrito do licenciante. Exemplos: instalá-lo
+em computadores ou dispositivos de um centro de simulação, sala de jogos, escola ou evento utilizados pelo público ou
+por clientes; alugar dispositivos que o executem; oferecê-lo como parte de um produto ou serviço pago; instalá-lo
+para terceiros mediante pagamento.
+
+4. O QUE NÃO PODE FAZER
+
+Salvo quando a lei imperativa o permita independentemente deste contrato (por exemplo, as utilizações que o artigo 38
+da Lei turca n.º 5846 sobre Obras Intelectuais e Artísticas, ou a lei do seu país, permitem sem o consentimento do
+titular dos direitos, como fazer uma cópia de segurança ou obter a interoperabilidade), não pode:
+- vender, alugar, emprestar, sublicenciar ou de outra forma distribuir o Software, nem disponibilizá-lo para
+  transferência fora dos canais oficiais da secção 16;
+- copiar o Software exceto para o instalar e utilizar como este contrato permite;
+- modificar, traduzir, descompilar, desmontar ou fazer engenharia inversa do Software, nem criar obras nele
+  baseadas;
+- criar, utilizar ou distribuir versões modificadas do Software, nem apresentá-lo, no todo ou em parte, com outro
+  nome ou como obra sua;
+- contornar ou desativar a aceitação da licença, as verificações de atualização, a aprovação de emparelhamento ou
+  outras proteções do Software;
+- remover ou alterar avisos de direitos de autor, textos de licença ou marcas do Software;
 - utilizar o Software de forma que viole a lei ou os direitos de terceiros.
 
-3. PROPRIEDADE
+Os termos de serviço do GitHub podem permitir-lhe ver ou fazer um fork do repositório público de transferências no
+GitHub. Isso não lhe confere nenhum outro direito sobre o Software.
 
-O Software é licenciado, não vendido. Todos os direitos sobre o Software, incluindo o seu código-fonte, que não é
-publicado, pertencem ao licenciante. Todos os direitos não expressamente concedidos neste contrato são reservados.
+5. PROPRIEDADE
 
-4. COMPONENTES DE CÓDIGO ABERTO
+O Software é licenciado, não vendido. Todos os direitos sobre o Software, incluindo o código-fonte, o design e o
+nome, pertencem ao licenciante, exceto as partes de terceiros referidas nas secções 6 e 7, que pertencem aos
+respetivos titulares. Todos os direitos não expressamente concedidos neste contrato ficam reservados.
 
-O Software inclui componentes de código aberto, enumerados com as respetivas licenças em THIRD-PARTY-NOTICES.md (ao
-lado da aplicação instalada e na página de transferência). Esses componentes regem-se pelas suas próprias licenças,
-e nada neste contrato limita os seus direitos ao abrigo delas.
+6. COMPONENTES DE CÓDIGO ABERTO
 
-5. OS SEUS JOGOS
+O Software inclui componentes de código aberto, listados com as respetivas licenças em THIRD-PARTY-NOTICES.md (junto
+da aplicação instalada e na página de transferência). Esses componentes regem-se pelas suas próprias licenças, e nada
+neste contrato limita os seus direitos ao abrigo delas.
+
+7. OS SEUS JOGOS E O SEU CONTEÚDO
 
 O Software funciona com Euro Truck Simulator 2 e American Truck Simulator. Precisa da sua própria cópia legítima do
-jogo. O Software lê os ficheiros do jogo instalado e os seus jogos guardados no seu próprio computador para
-construir os seus mapas e mostrar os seus dados; nenhum conteúdo do jogo é distribuído com ele. O instalador
-adiciona o plugin de telemetria do Software aos jogos que encontra, e a desinstalação remove-o.
+jogo. O Software lê os ficheiros do jogo instalado e os seus jogos guardados no seu próprio computador para criar os
+seus mapas e mostrar os seus dados; não altera os seus jogos guardados e nenhum conteúdo do jogo é distribuído com
+ele. O instalador adiciona o plugin de telemetria do Software aos jogos que encontra, e a desinstalação remove-o; o
+Software não toca em nenhum outro ficheiro da pasta de plugins do jogo.
 
-O The Rig Buddy não está associado à SCS Software, nem é aprovado ou patrocinado por ela. Euro Truck Simulator 2 e
+Os jogos, os seus mapas, modelos, texturas, sons e outros conteúdos pertencem à SCS Software e aos seus
+licenciantes. Este contrato não lhe confere nenhum direito sobre esse conteúdo. Os mapas e outros dados que o
+Software cria a partir do seu jogo destinam-se ao seu próprio uso com o Software nos seus próprios dispositivos; não
+os distribua. Deve cumprir o contrato de licença do próprio jogo e os termos da loja onde o comprou.
+
+O The Rig Buddy não está associado à SCS Software nem é aprovado ou patrocinado por ela. Euro Truck Simulator 2 e
 American Truck Simulator são marcas da SCS Software. Todas as outras marcas pertencem aos respetivos titulares.
 
-6. OS SEUS DADOS
+8. APENAS PARA SIMULAÇÃO
 
-O Software não tem conta e não envia nada sobre si, o seu computador ou os seus jogos ao licenciante nem a mais
-ninguém. Os seus dados ficam no seu computador e só circulam entre ele e os dispositivos móveis que ligar na sua
-própria rede. O Software só acede à internet para procurar e transferir as suas atualizações e, enquanto ouve o
-rádio do jogo, para ler o título da música a partir da emissão da estação de rádio.
+O Software foi feito para ser utilizado apenas com jogos de simulação de camiões. Os seus mapas, rotas, limites de
+velocidade, avisos e outras informações vêm do jogo e podem estar errados. Não utilize o Software, nem qualquer
+informação dele, para conduzir ou navegar com um veículo real, nem para qualquer fim em que um erro possa causar
+ferimentos, morte ou danos materiais. Não utilize a aplicação móvel enquanto conduz um veículo real.
 
-7. ATUALIZAÇÕES
+9. A SUA REDE E OS SEUS DISPOSITIVOS
 
-O Software procura atualizações e pode transferi-las e instalá-las. Uma atualização rege-se por este contrato, a
-menos que venha acompanhada de condições próprias.
+Enquanto está em execução, a aplicação para Windows oferece os seus serviços aos dispositivos móveis da sua rede
+local (portas TCP 62840 e 62843, porta UDP 62846). Utilize-a apenas em redes em que confie, como a sua rede
+doméstica, e não torne estas portas acessíveis a partir da internet (por exemplo, por reencaminhamento de portas).
+Um novo dispositivo móvel só é emparelhado depois de o permitir na aplicação para Windows; permita apenas os seus
+próprios dispositivos, porque um dispositivo emparelhado pode ver os dados do jogo que o Software mostra, premir
+teclas no jogo através da sua caixa de botões e controlar o seu leitor de música. Pode remover todos os
+emparelhamentos na aplicação a qualquer momento. É responsável pela segurança do seu computador, dos seus
+dispositivos e da sua rede.
 
-8. AUSÊNCIA DE GARANTIA
+10. OS SEUS DADOS E A PRIVACIDADE
 
-O Software é fornecido "tal como está", sem garantia de qualquer tipo, expressa ou implícita, incluindo as
-garantias de comerciabilidade, adequação a um fim específico e não violação, na medida em que a lei o permita. O
-licenciante não promete que o Software esteja livre de erros nem que funcione com todas as versões do jogo, mods,
-dispositivos ou redes. Uma atualização do jogo pode impedir o Software de funcionar até que este seja atualizado.
+O Software não tem contas e não envia dados pessoais ao licenciante; o licenciante não recebe nem guarda os seus
+dados. Os seus dados, como as suas definições, os dispositivos emparelhados e os mapas criados a partir do seu jogo,
+ficam no seu computador e só circulam entre ele e os dispositivos móveis que emparelha na sua própria rede. Os seus
+dados são seus.
 
-9. LIMITAÇÃO DE RESPONSABILIDADE
+O Software liga-se à internet apenas para:
+- verificar e transferir as suas atualizações a partir do GitHub (a GitHub, Inc. vê o seu endereço IP e os dados
+  técnicos do pedido, nos termos da sua própria declaração de privacidade);
+- ler o título da música a partir da emissão de uma estação de rádio na internet enquanto a ouve no jogo (a estação
+  vê o seu endereço IP).
 
-Na medida em que a lei o permita, o licenciante não é responsável por quaisquer danos indiretos, acidentais,
-especiais ou consequenciais, nem pela perda de dados, jogos guardados, lucros ou utilização, decorrentes do
-Software ou da sua utilização, mesmo que tenha sido avisado da sua possibilidade. Quando a responsabilidade não
-puder ser excluída, fica limitada ao montante que pagou pelo Software, se o tiver pago. Nada neste contrato limita
-a responsabilidade que não possa ser limitada por lei.
+A Política de Privacidade (PRIVACY.md, na página de transferência) explica isto em pormenor. O Software lê os seus
+jogos guardados mas não os altera; ainda assim, faça cópias de segurança dos seus jogos guardados e de outros dados
+importantes.
 
-10. CESSAÇÃO
+11. ATUALIZAÇÕES E SUPORTE
 
-Este contrato vigora até cessar. Cessa automaticamente se o violar. Pode pôr-lhe termo a qualquer momento
-desinstalando o Software. Quando cessar, deve deixar de utilizar o Software e removê-lo. As secções 3, 4, 8, 9 e 11
-mantêm-se em vigor após a cessação deste contrato.
+A aplicação para Windows procura atualizações e pode transferi-las e instalá-las automaticamente; também pode
+procurar atualizações nas suas definições. Cada atualização rege-se pela versão deste contrato que a acompanha.
 
-11. LEI APLICÁVEL E TRIBUNAIS
+O licenciante não tem obrigação de fornecer atualizações, correções, suporte ou manutenção, de manter o Software
+compatível com qualquer versão do jogo, mod, dispositivo ou rede, nem de continuar a desenvolvê-lo ou distribuí-lo.
+O licenciante pode deixar de desenvolver ou distribuir o Software a qualquer momento.
 
-Este contrato rege-se pelas leis da República da Turquia. Os litígios são resolvidos pelos tribunais da República
-da Turquia. Se for consumidor, isto não lhe retira qualquer proteção conferida pela lei imperativa do país onde
-reside.
+12. AUSÊNCIA DE GARANTIA
 
-12. DISPOSIÇÕES GERAIS
+Na medida permitida por lei, o Software é fornecido "tal como está", sem garantia de qualquer tipo, expressa ou
+implícita, incluindo as garantias de comerciabilidade, adequação a um fim específico e não violação. O licenciante
+não promete que o Software esteja livre de erros nem que funcione com todas as versões do jogo, mods, dispositivos
+ou redes; uma atualização do jogo pode impedi-lo de funcionar até ser atualizado. Nada neste contrato limita os
+direitos que um consumidor tem ao abrigo da lei imperativa.
 
-Se alguma parte deste contrato for considerada inaplicável, o restante mantém-se em vigor. O licenciante pode
-alterar este contrato para versões futuras do Software; a cada versão aplica-se o texto que a acompanha. Este
-contrato constitui o acordo integral entre si e o licenciante relativamente ao Software.
+13. RESPONSABILIDADE
 
-Este contrato é celebrado em turco. Os textos noutras línguas, incluindo este, são traduções fornecidas por
-conveniência. Se uma tradução divergir do texto em turco, prevalece o texto em turco.
+Na medida permitida por lei, o licenciante não é responsável por danos indiretos, acidentais, especiais ou
+consequenciais, nem pela perda de dados, jogos guardados, lucros ou utilização, decorrentes do Software ou da sua
+utilização.
 
-Questões: através da página de transferência, https://github.com/okokbudak/the-rig-buddy-releases
+Nada neste contrato exclui ou limita a responsabilidade por dolo ou negligência grave (artigo 115 do Código turco
+das Obrigações n.º 6098), por morte ou danos pessoais, nem qualquer outra responsabilidade que não possa ser excluída
+ou limitada nos termos da lei imperativa.
+
+14. CESSAÇÃO
+
+Pode pôr fim a este contrato a qualquer momento desinstalando o Software.
+
+Se violar este contrato de forma grave, o licenciante pode pôr fim à sua licença mediante notificação. Se a violação
+puder ser corrigida, o licenciante notificá-lo-á primeiro e dar-lhe-á pelo menos 15 dias para a corrigir. Uma
+violação da secção 4 por distribuir o Software, por criar ou distribuir versões modificadas ou por contornar as suas
+proteções não pode ser corrigida e põe fim à sua licença de imediato.
+
+Quando este contrato cessar, deve deixar de utilizar o Software e desinstalá-lo. As secções 5, 6, 7, 12, 13, 15 e 17
+mantêm-se em vigor após a cessação.
+
+15. LEI APLICÁVEL E TRIBUNAIS
+
+Este contrato rege-se pela lei da República da Turquia, excluindo as suas normas de conflitos de leis. Os litígios
+são resolvidos pelos tribunais e serviços de execução da República da Turquia.
+
+Se for consumidor, esta secção não o priva da proteção que lhe é conferida pela lei imperativa do país onde vive,
+nem do direito de recorrer aos organismos de consumo e tribunais que essa lei considera competentes. Na Turquia, são
+as comissões de arbitragem de consumo e os tribunais de consumo previstos na Lei n.º 6502 de Proteção do Consumidor.
+
+16. CANAIS OFICIAIS
+
+Os canais oficiais do Software são a página de transferência,
+https://github.com/okokbudak/the-rig-buddy-releases, a própria função de atualização do Software e as lojas de
+aplicações que o licenciante anunciar nessa página. Cópias obtidas noutros locais podem estar alteradas ou não ser
+seguras.
+
+17. ALTERAÇÕES E DISPOSIÇÕES GERAIS
+
+O licenciante pode alterar este contrato para versões futuras do Software. Um contrato alterado tem um novo número de
+versão e uma nova data, e o Software mostra-o e pede-lhe que o aceite antes de utilizar a versão com que vem; se não
+o aceitar, não utilize essa versão. Uma versão que já aceitou continua a aplicar-se às versões do Software com que
+veio.
+
+Se alguma parte deste contrato for considerada inexequível, o restante mantém-se em vigor. O facto de o licenciante
+não exercer um direito não significa que renuncie a ele. Não pode transmitir este contrato; o licenciante pode
+transmiti-lo a quem assumir os seus direitos sobre o Software. Este contrato constitui o acordo integral entre si e
+o licenciante relativamente ao Software.
+
+Perguntas, notificações e pedidos: através da página de transferência,
+https://github.com/okokbudak/the-rig-buddy-releases (Issues).

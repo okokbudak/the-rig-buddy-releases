@@ -1,106 +1,200 @@
 THE RIG BUDDY - ENDBENUTZER-LIZENZVERTRAG
 
+Lizenzversion 1.0 - gültig ab 18. Dezember 2026
+SPDX-License-Identifier: LicenseRef-TheRigBuddy-Proprietary
 Copyright (C) 2026 Orhan Kökbudak. Alle Rechte vorbehalten.
 
-Dieser Vertrag wird zwischen Ihnen und Orhan Kökbudak ("der Lizenzgeber") geschlossen und gilt für The Rig Buddy:
-die Windows-Anwendung, das Installationsprogramm, das Spiel-Plugin, die mobile App, deren Updates und deren
-Dokumentation ("die Software"). Indem Sie die Software installieren oder verwenden, nehmen Sie diesen Vertrag an.
-Wenn Sie ihn nicht annehmen, installieren und verwenden Sie die Software nicht.
+Dieser Vertrag ist in türkischer Sprache geschlossen. Dieser deutsche Text ist eine Übersetzung, die der
+Bequemlichkeit dient; weicht er vom türkischen Text ab, geht der türkische Text vor, sofern zwingendes Recht nichts
+anderes verlangt.
 
-1. LIZENZ
+1. DIE PARTEIEN, DIE SOFTWARE UND DIE ANNAHME
 
-Der Lizenzgeber gewährt Ihnen eine persönliche, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz,
-die Software kostenlos auf Computern und Mobilgeräten, die Ihnen gehören oder über die Sie verfügen, für Ihren
-eigenen Gebrauch zu installieren und zu verwenden.
+Dieser Vertrag wird zwischen Ihnen und Orhan Kökbudak ("der Lizenzgeber") geschlossen. Er gilt für The Rig Buddy:
+die Windows-Anwendung, ihr Installationsprogramm, ihr Spiel-Plugin, die mobile App, deren Updates und deren
+Dokumentation ("die Software").
 
-Die Software ist vorerst kostenlos. Der Lizenzgeber kann künftig kostenpflichtige Versionen, kostenpflichtige
-Funktionen oder Abonnements anbieten. Eine Zahlung wird nur zu Bedingungen verlangt, die Sie vor der Zahlung sehen
-und annehmen; sie gilt nicht für das, was Sie nach diesem Vertrag bereits kostenlos nutzen.
+Sie nehmen diesen Vertrag an, indem Sie im Installationsprogramm oder in der App "Ich stimme zu" (oder Gleichwertiges)
+wählen. Die Software speichert die Version des Vertrags, die Sie angenommen haben, und das Datum, nur auf Ihrem
+eigenen Gerät. Wenn Sie ihn nicht annehmen, installieren und benutzen Sie die Software nicht.
 
-2. WAS SIE NICHT TUN DÜRFEN
+2. LIZENZ
 
-Soweit das Gesetz es nicht unabhängig von diesem Vertrag erlaubt, dürfen Sie nicht:
-- die Software verkaufen, vermieten, verleihen, unterlizenzieren oder auf andere Weise verbreiten oder sie an
-  einem anderen Ort als den eigenen Seiten des Lizenzgebers zum Herunterladen anbieten;
-- die Software kopieren, außer um sie gemäß diesem Vertrag zu installieren und zu verwenden;
-- die Software verändern, übersetzen, dekompilieren, disassemblieren oder zurückentwickeln (Reverse Engineering)
-  oder darauf beruhende Werke erstellen;
+Solange Sie diesen Vertrag einhalten, gewährt Ihnen der Lizenzgeber eine persönliche, nicht ausschließliche, nicht
+übertragbare, nicht unterlizenzierbare Lizenz, die nur nach Abschnitt 14 widerrufen werden kann, die Software auf
+Computern und Mobilgeräten zu installieren und zu benutzen, die Ihnen gehören oder über die Sie verfügen.
+
+Die Software ist vorerst kostenlos. Kostenlos bedeutet nicht Open Source: Der Quellcode der Software ist nicht
+veröffentlicht, und es wird kein Recht daran gewährt. Der Lizenzgeber kann später kostenpflichtige Versionen,
+kostenpflichtige Funktionen oder Abonnements anbieten; eine Zahlung wird nur zu Bedingungen verlangt, die Sie vor der
+Zahlung sehen und annehmen, und niemals für das, was Sie nach diesem Vertrag bereits kostenlos nutzen.
+
+3. PRIVATE UND GEWERBLICHE NUTZUNG
+
+Sie dürfen die Software für Ihre eigenen Zwecke benutzen. Dazu gehört, sie in Livestreams, Videos, Screenshots und
+anderen Inhalten zu zeigen, die Sie erstellen, auch wenn Sie mit diesen Inhalten Geld verdienen, solange Sie die
+Software nicht als Ihre eigene ausgeben.
+
+Jede andere gewerbliche Nutzung bedarf der vorherigen schriftlichen Erlaubnis des Lizenzgebers. Beispiele: die
+Installation auf Computern oder Geräten eines Simulationszentrums, eines Gaming-Cafés, einer Schule oder einer
+Veranstaltung, die von der Öffentlichkeit oder von Kunden benutzt werden; die Vermietung von Geräten, auf denen sie
+läuft; das Anbieten als Teil eines kostenpflichtigen Produkts oder einer Dienstleistung; die Installation für andere
+gegen Entgelt.
+
+4. WAS SIE NICHT TUN DÜRFEN
+
+Soweit nicht zwingendes Recht es unabhängig von diesem Vertrag erlaubt (zum Beispiel die Nutzungen, die Artikel 38
+des türkischen Gesetzes Nr. 5846 über geistige und künstlerische Werke oder das Recht Ihres Landes ohne Zustimmung
+des Rechteinhabers erlaubt, etwa eine Sicherungskopie oder die Herstellung der Interoperabilität), dürfen Sie nicht:
+- die Software verkaufen, vermieten, verleihen, unterlizenzieren oder auf andere Weise verbreiten oder sie an anderer
+  Stelle als den offiziellen Kanälen in Abschnitt 16 zum Herunterladen anbieten;
+- die Software vervielfältigen, außer um sie so zu installieren und zu benutzen, wie dieser Vertrag es erlaubt;
+- die Software verändern, übersetzen, dekompilieren, disassemblieren oder zurückentwickeln oder darauf beruhende
+  Werke schaffen;
+- veränderte Fassungen der Software erstellen, benutzen oder verbreiten oder sie ganz oder teilweise unter einem
+  anderen Namen oder als Ihr eigenes Werk ausgeben;
+- die Lizenzannahme, die Update-Prüfungen, die Kopplungsfreigabe oder andere Schutzmaßnahmen der Software umgehen
+  oder abschalten;
 - Urheberrechtsvermerke, Lizenztexte oder Marken in der Software entfernen oder ändern;
-- die Software in einer Weise verwenden, die gegen das Gesetz oder die Rechte anderer verstößt.
+- die Software so benutzen, dass gegen das Gesetz oder die Rechte anderer verstoßen wird.
 
-3. EIGENTUM
+Die Nutzungsbedingungen von GitHub können Ihnen erlauben, das öffentliche Download-Repository auf GitHub anzusehen
+oder zu forken. Das gibt Ihnen kein weiteres Recht an der Software.
 
-Die Software wird lizenziert, nicht verkauft. Alle Rechte an ihr, einschließlich ihres nicht veröffentlichten
-Quellcodes, liegen beim Lizenzgeber. Alle nicht ausdrücklich in diesem Vertrag gewährten Rechte bleiben
+5. EIGENTUM
+
+Die Software wird lizenziert, nicht verkauft. Alle Rechte an der Software, einschließlich ihres Quellcodes, ihrer
+Gestaltung und ihres Namens, gehören dem Lizenzgeber, mit Ausnahme der Bestandteile Dritter in den Abschnitten 6 und
+7, die ihren eigenen Rechteinhabern gehören. Alle nicht ausdrücklich in diesem Vertrag gewährten Rechte bleiben
 vorbehalten.
 
-4. OPEN-SOURCE-KOMPONENTEN
+6. OPEN-SOURCE-BESTANDTEILE
 
-Die Software enthält Open-Source-Komponenten, die mit ihren Lizenzen in THIRD-PARTY-NOTICES.md (neben der
-installierten Anwendung und auf der Download-Seite) aufgeführt sind. Für diese Komponenten gelten ihre eigenen
-Lizenzen, und nichts in diesem Vertrag schränkt Ihre Rechte aus diesen Lizenzen ein.
+Die Software enthält Open-Source-Bestandteile, die mit ihren Lizenzen in THIRD-PARTY-NOTICES.md (neben der
+installierten Anwendung und auf der Download-Seite) aufgeführt sind. Für diese Bestandteile gelten ihre eigenen
+Lizenzen, und nichts in diesem Vertrag schränkt Ihre Rechte daraus ein.
 
-5. IHRE SPIELE
+7. IHRE SPIELE UND DEREN INHALTE
 
 Die Software funktioniert mit Euro Truck Simulator 2 und American Truck Simulator. Sie benötigen Ihre eigene
 rechtmäßige Kopie des Spiels. Die Software liest die Dateien Ihres installierten Spiels und Ihre Spielstände auf
-Ihrem eigenen Computer, um ihre Karten zu erstellen und Ihre Daten anzuzeigen; mit ihr werden keine Spielinhalte
-verbreitet. Das Installationsprogramm fügt den gefundenen Spielen das Telemetrie-Plugin der Software hinzu; bei der
-Deinstallation wird es wieder entfernt.
+Ihrem eigenen Computer, um ihre Karten zu erstellen und Ihre Daten anzuzeigen; sie verändert Ihre Spielstände nicht,
+und es werden keine Spielinhalte mit ihr verbreitet. Das Installationsprogramm fügt den gefundenen Spielen das
+Telemetrie-Plugin der Software hinzu, und die Deinstallation entfernt es; die Software berührt keine andere Datei im
+Plugin-Ordner des Spiels.
 
-The Rig Buddy steht in keiner Verbindung zu SCS Software und wird von SCS Software weder unterstützt noch
-gefördert. Euro Truck Simulator 2 und American Truck Simulator sind Marken von SCS Software. Alle anderen Marken
-gehören ihren Inhabern.
+Die Spiele, ihre Karten, Modelle, Texturen, Klänge und anderen Inhalte gehören SCS Software und deren Lizenzgebern.
+Dieser Vertrag gibt Ihnen kein Recht an diesen Inhalten. Karten und andere Daten, die die Software aus Ihrem Spiel
+erstellt, sind für Ihren eigenen Gebrauch mit der Software auf Ihren eigenen Geräten bestimmt; verbreiten Sie sie
+nicht. Sie müssen den eigenen Lizenzvertrag des Spiels und die Bedingungen des Shops einhalten, in dem Sie es gekauft
+haben.
 
-6. IHRE DATEN
+The Rig Buddy ist nicht mit SCS Software verbunden und wird von SCS Software weder unterstützt noch gesponsert. Euro
+Truck Simulator 2 und American Truck Simulator sind Marken von SCS Software. Alle anderen Marken gehören ihren
+Inhabern.
 
-Die Software hat kein Konto und sendet nichts über Sie, Ihren Computer oder Ihre Spiele an den Lizenzgeber oder an
-Dritte. Ihre Daten bleiben auf Ihrem Computer und werden nur zwischen ihm und den Mobilgeräten übertragen, die Sie
-in Ihrem eigenen Netzwerk verbinden. Die Software geht nur online, um nach ihren Updates zu suchen und sie
-herunterzuladen, und, während Sie das Radio im Spiel hören, um den Songtitel aus dem Stream des Radiosenders zu
-lesen.
+8. NUR FÜR DIE SIMULATION
 
-7. UPDATES
+Die Software ist nur für die Verwendung mit Lkw-Simulationsspielen gemacht. Ihre Karten, Routen, Tempolimits,
+Warnungen und anderen Informationen stammen aus dem Spiel und können falsch sein. Benutzen Sie die Software oder
+Informationen daraus nicht, um ein echtes Fahrzeug zu fahren oder damit zu navigieren, und nicht für Zwecke, bei denen
+ein Fehler zu Verletzung, Tod oder Sachschaden führen könnte. Benutzen Sie die mobile App nicht, während Sie ein
+echtes Fahrzeug fahren.
 
-Die Software sucht nach Updates und kann sie herunterladen und installieren. Ein Update unterliegt diesem Vertrag,
-sofern es nicht mit eigenen Bedingungen geliefert wird.
+9. IHR NETZWERK UND IHRE GERÄTE
 
-8. KEINE GEWÄHRLEISTUNG
+Solange sie läuft, bietet die Windows-Anwendung ihre Dienste den Mobilgeräten in Ihrem lokalen Netzwerk an
+(TCP-Ports 62840 und 62843, UDP-Port 62846). Benutzen Sie sie nur in Netzwerken, denen Sie vertrauen, etwa Ihrem
+Heimnetz, und machen Sie diese Ports nicht aus dem Internet erreichbar (zum Beispiel durch Portweiterleitung). Ein
+neues Mobilgerät wird erst gekoppelt, nachdem Sie es in der Windows-Anwendung erlaubt haben; erlauben Sie nur Ihre
+eigenen Geräte, denn ein gekoppeltes Gerät kann die Spieldaten sehen, die die Software anzeigt, über ihre Tastenbox
+Tasten im Spiel drücken und Ihren Musikplayer steuern. Sie können jederzeit alle Kopplungen in der Anwendung
+entfernen. Für die Sicherheit Ihres Computers, Ihrer Geräte und Ihres Netzwerks sind Sie verantwortlich.
 
-Die Software wird, soweit gesetzlich zulässig, "wie besehen" ohne ausdrückliche oder stillschweigende Gewährleistung
-jeglicher Art bereitgestellt, einschließlich der Gewährleistung der Marktgängigkeit, der Eignung für einen
-bestimmten Zweck und der Nichtverletzung von Rechten. Der Lizenzgeber sichert nicht zu, dass die Software fehlerfrei
-ist oder mit jeder Spielversion, jedem Mod, Gerät oder Netzwerk funktioniert. Ein Spiel-Update kann verhindern,
-dass die Software funktioniert, bis sie aktualisiert wird.
+10. IHRE DATEN UND DATENSCHUTZ
 
-9. HAFTUNGSBESCHRÄNKUNG
+Die Software hat keine Konten und sendet dem Lizenzgeber keine personenbezogenen Daten; der Lizenzgeber erhält und
+speichert Ihre Daten nicht. Ihre Daten, etwa Ihre Einstellungen, die gekoppelten Geräte und die aus Ihrem Spiel
+erstellten Karten, bleiben auf Ihrem Computer und werden nur zwischen ihm und den Mobilgeräten übertragen, die Sie in
+Ihrem eigenen Netzwerk koppeln. Ihre Daten gehören Ihnen.
 
-Soweit gesetzlich zulässig, haftet der Lizenzgeber nicht für indirekte, zufällige, besondere oder Folgeschäden oder
-für den Verlust von Daten, Spielständen, Gewinnen oder Nutzungsmöglichkeiten, die aus der Software oder ihrer
-Verwendung entstehen, selbst wenn er auf die Möglichkeit solcher Schäden hingewiesen wurde. Wo die Haftung nicht
-ausgeschlossen werden kann, ist sie auf den Betrag beschränkt, den Sie gegebenenfalls für die Software bezahlt
-haben. Nichts in diesem Vertrag beschränkt eine Haftung, die gesetzlich nicht beschränkt werden kann.
+Die Software verbindet sich nur mit dem Internet, um:
+- ihre Updates bei GitHub zu prüfen und herunterzuladen (GitHub, Inc. sieht Ihre IP-Adresse und technische Daten der
+  Anfrage, nach seiner eigenen Datenschutzerklärung);
+- den Songtitel aus dem Stream eines Internetradiosenders zu lesen, während Sie ihn im Spiel hören (der Sender sieht
+  Ihre IP-Adresse).
 
-10. BEENDIGUNG
+Die Datenschutzerklärung (PRIVACY.md, auf der Download-Seite) erklärt dies im Einzelnen. Die Software liest Ihre
+Spielstände, verändert sie aber nicht; legen Sie trotzdem Sicherungen Ihrer Spielstände und anderer wichtiger Daten
+an.
 
-Dieser Vertrag gilt, bis er endet. Er endet automatisch, wenn Sie gegen ihn verstoßen. Sie können ihn jederzeit
-beenden, indem Sie die Software deinstallieren. Mit seinem Ende müssen Sie die Verwendung der Software einstellen
-und sie entfernen. Die Abschnitte 3, 4, 8, 9 und 11 gelten über das Ende dieses Vertrags hinaus.
+11. UPDATES UND SUPPORT
 
-11. ANWENDBARES RECHT UND GERICHTSSTAND
+Die Windows-Anwendung prüft auf Updates und kann sie selbständig herunterladen und installieren; Sie können in ihren
+Einstellungen auch selbst nach Updates suchen. Für jedes Update gilt die Version dieses Vertrags, die mit ihm kommt.
 
-Dieser Vertrag unterliegt dem Recht der Republik Türkei. Streitigkeiten werden von den Gerichten der Republik
-Türkei entschieden. Wenn Sie Verbraucher sind, nimmt Ihnen dies keinen Schutz, den Ihnen das zwingende Recht des
-Landes gewährt, in dem Sie leben.
+Der Lizenzgeber ist nicht verpflichtet, Updates, Fehlerbehebungen, Support oder Wartung zu liefern, die Software mit
+einer Spielversion, einem Mod, einem Gerät oder einem Netzwerk kompatibel zu halten oder sie weiterzuentwickeln oder
+weiter zu verbreiten. Der Lizenzgeber kann die Entwicklung oder Verbreitung der Software jederzeit einstellen.
 
-12. ALLGEMEINES
+12. KEINE GEWÄHRLEISTUNG
 
-Sollte eine Bestimmung dieses Vertrags nicht durchsetzbar sein, bleibt der Rest in Kraft. Der Lizenzgeber kann
-diesen Vertrag für künftige Versionen der Software ändern; für jede Version gilt der Text, der mit ihr geliefert
-wird. Dieser Vertrag ist die gesamte Vereinbarung zwischen Ihnen und dem Lizenzgeber über die Software.
+Soweit gesetzlich zulässig, wird die Software "wie besehen" bereitgestellt, ohne ausdrückliche oder stillschweigende
+Gewährleistung jeglicher Art, einschließlich der Gewährleistung der Marktgängigkeit, der Eignung für einen bestimmten
+Zweck und der Nichtverletzung von Rechten. Der Lizenzgeber verspricht nicht, dass die Software fehlerfrei ist oder mit
+jeder Spielversion, jedem Mod, Gerät oder Netzwerk funktioniert; ein Spiel-Update kann sie bis zu ihrem eigenen Update
+funktionsunfähig machen. Nichts in diesem Vertrag schränkt die Rechte ein, die ein Verbraucher nach zwingendem Recht
+hat.
 
-Dieser Vertrag wird in türkischer Sprache geschlossen. Die Texte in anderen Sprachen, einschließlich dieses, sind
-Übersetzungen, die der Einfachheit halber bereitgestellt werden. Weicht eine Übersetzung vom türkischen Text ab,
-ist der türkische Text maßgeblich.
+13. HAFTUNG
 
-Fragen: über die Download-Seite, https://github.com/okokbudak/the-rig-buddy-releases
+Soweit gesetzlich zulässig, haftet der Lizenzgeber nicht für indirekte, beiläufige, besondere Schäden oder
+Folgeschäden oder für den Verlust von Daten, Spielständen, Gewinn oder Nutzung, die sich aus der Software oder ihrer
+Benutzung ergeben.
+
+Nichts in diesem Vertrag schließt die Haftung für Vorsatz oder grobe Fahrlässigkeit (Artikel 115 des türkischen
+Obligationengesetzes Nr. 6098), für Tod oder Körperverletzung oder eine andere Haftung aus oder beschränkt sie, die
+nach zwingendem Recht nicht ausgeschlossen oder beschränkt werden kann.
+
+14. BEENDIGUNG
+
+Sie können diesen Vertrag jederzeit beenden, indem Sie die Software deinstallieren.
+
+Verletzen Sie diesen Vertrag wesentlich, kann der Lizenzgeber Ihre Lizenz durch Mitteilung beenden. Lässt sich die
+Verletzung beheben, gibt Ihnen der Lizenzgeber zuerst Bescheid und mindestens 15 Tage Zeit, sie zu beheben. Ein
+Verstoß gegen Abschnitt 4 durch Verbreiten der Software, durch Erstellen oder Verbreiten veränderter Fassungen oder
+durch Umgehen ihrer Schutzmaßnahmen lässt sich nicht beheben und beendet Ihre Lizenz sofort.
+
+Endet dieser Vertrag, müssen Sie die Benutzung der Software einstellen und sie deinstallieren. Die Abschnitte 5, 6,
+7, 12, 13, 15 und 17 gelten über sein Ende hinaus.
+
+15. ANWENDBARES RECHT UND GERICHTE
+
+Dieser Vertrag unterliegt dem Recht der Republik Türkei unter Ausschluss ihrer Kollisionsnormen. Streitigkeiten
+werden von den Gerichten und Vollstreckungsbehörden der Republik Türkei entschieden.
+
+Sind Sie Verbraucher, nimmt Ihnen dieser Abschnitt weder den Schutz, den Ihnen das zwingende Recht des Landes
+gewährt, in dem Sie leben, noch Ihr Recht, sich an die Verbraucherstellen und Gerichte zu wenden, die dieses Recht für
+zuständig erklärt. In der Türkei sind dies die Verbraucherschiedsausschüsse und Verbrauchergerichte nach dem Gesetz
+Nr. 6502 über den Verbraucherschutz.
+
+16. OFFIZIELLE KANÄLE
+
+Die offiziellen Kanäle der Software sind die Download-Seite,
+https://github.com/okokbudak/the-rig-buddy-releases, die eigene Update-Funktion der Software und die App-Stores,
+die der Lizenzgeber auf dieser Seite bekannt gibt. Kopien von anderswo können verändert oder unsicher sein.
+
+17. ÄNDERUNGEN UND ALLGEMEINES
+
+Der Lizenzgeber kann diesen Vertrag für künftige Versionen der Software ändern. Ein geänderter Vertrag hat eine neue
+Versionsnummer und ein neues Datum, und die Software zeigt ihn an und bittet Sie, ihn anzunehmen, bevor Sie die
+Version benutzen, mit der er kommt; nehmen Sie ihn nicht an, benutzen Sie diese Version nicht. Eine Version, die Sie
+bereits angenommen haben, gilt weiter für die Versionen der Software, mit denen sie kam.
+
+Ist ein Teil dieses Vertrags nicht durchsetzbar, bleibt der Rest in Kraft. Setzt der Lizenzgeber ein Recht nicht
+durch, verzichtet er damit nicht darauf. Sie dürfen diesen Vertrag nicht übertragen; der Lizenzgeber darf ihn auf
+denjenigen übertragen, der seine Rechte an der Software übernimmt. Dieser Vertrag ist die gesamte Vereinbarung
+zwischen Ihnen und dem Lizenzgeber über die Software.
+
+Fragen, Mitteilungen und Anliegen: über die Download-Seite,
+https://github.com/okokbudak/the-rig-buddy-releases (Issues).

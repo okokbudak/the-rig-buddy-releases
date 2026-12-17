@@ -1,100 +1,188 @@
 THE RIG BUDDY - SON KULLANICI LİSANS SÖZLEŞMESİ
 
+Lisans sürümü 1.0 - yürürlük tarihi 18 Aralık 2026
+SPDX-License-Identifier: LicenseRef-TheRigBuddy-Proprietary
 Telif Hakkı (C) 2026 Orhan Kökbudak. Tüm hakları saklıdır.
 
-Bu sözleşme sizinle Orhan Kökbudak ("lisans veren") arasında yapılır ve The Rig Buddy'yi kapsar: Windows
+Bu sözleşme Türkçe olarak yapılmıştır. Diğer dillerdeki metinler kolaylık sağlamak için sunulan çevirilerdir.
+Emredici hukuk aksini gerektirmedikçe, Türkçe metin ile bir çeviri arasında fark olması durumunda Türkçe metin
+geçerlidir.
+
+1. TARAFLAR, YAZILIM VE KABUL
+
+Bu sözleşme sizinle Orhan Kökbudak ("lisans veren") arasında yapılır. Sözleşme The Rig Buddy'yi kapsar: Windows
 uygulaması, kurulum programı, oyun eklentisi, mobil uygulama, bunların güncellemeleri ve belgeleri ("Yazılım").
-Yazılımı kurarak ya da kullanarak bu sözleşmeyi kabul etmiş olursunuz. Kabul etmiyorsanız Yazılımı kurmayın ve
-kullanmayın.
 
-1. LİSANS
+Bu sözleşmeyi, kurulum programında ya da uygulamada "Kabul ediyorum" (veya eşdeğeri) seçeneğini seçerek kabul
+edersiniz. Yazılım, kabul ettiğiniz sözleşme sürümünü ve kabul tarihini yalnızca kendi cihazınızda saklar. Kabul
+etmiyorsanız Yazılımı kurmayın ve kullanmayın.
 
-Lisans veren size, Yazılımı sahibi olduğunuz ya da kullanımınızda olan bilgisayar ve mobil cihazlara kendi
-kullanımınız için ücretsiz olarak kurma ve kullanma hakkı veren kişisel, münhasır olmayan, devredilemez ve geri
-alınabilir bir lisans verir.
+2. LİSANS
 
-Yazılım şimdilik ücretsizdir. Lisans veren ileride ücretli sürümler, ücretli özellikler ya da abonelikler
-sunabilir. Herhangi bir ödeme ancak ödemeden önce görüp kabul ettiğiniz koşullarla istenir; bu sözleşme
-kapsamında ücretsiz kullandığınız şeyler için geriye dönük ödeme istenmez.
+Bu sözleşmeye uyduğunuz sürece lisans veren size, Yazılımı sahibi olduğunuz ya da kullanımınızda olan bilgisayar ve
+mobil cihazlara kurma ve kullanma hakkı veren kişisel, münhasır olmayan, devredilemez, alt lisans verilemez ve
+yalnızca 14. maddede belirtilen hâllerde sona erdirilebilir bir lisans verir.
 
-2. YAPAMAYACAKLARINIZ
+Yazılım şimdilik ücretsizdir. Ücretsiz olması açık kaynak olduğu anlamına gelmez: Yazılımın kaynak kodu
+yayımlanmamıştır ve kaynak kod üzerinde hiçbir hak verilmez. Lisans veren ileride ücretli sürümler, ücretli
+özellikler ya da abonelikler sunabilir; herhangi bir ödeme ancak ödemeden önce görüp kabul ettiğiniz koşullarla
+istenir ve bu sözleşme kapsamında ücretsiz kullandığınız şeyler için hiçbir zaman ödeme istenmez.
 
-Yasanın bu sözleşmeden bağımsız olarak izin verdiği durumlar dışında:
-- Yazılımı satamaz, kiralayamaz, ödünç veremez, alt lisans veremez, başka bir yolla dağıtamaz ya da lisans
-  verenin kendi sayfaları dışında bir yerde indirmeye sunamazsınız;
+3. KİŞİSEL VE TİCARİ KULLANIM
+
+Yazılımı kendi amaçlarınız için kullanabilirsiniz. Bu, Yazılımı kendi eseriniz gibi sunmadığınız sürece, onu canlı
+yayınlarda, videolarda, ekran görüntülerinde ve hazırladığınız diğer içeriklerde, bu içerikler size gelir getirse
+bile, göstermeyi de kapsar.
+
+Bunun dışındaki her türlü ticari kullanım için lisans verenin önceden yazılı izni gerekir. Örnekler: Yazılımı bir
+simülasyon merkezinin, oyun salonunun, okulun ya da halkın veya müşterilerin kullandığı bir etkinliğin bilgisayar ya
+da cihazlarına kurmak; Yazılımın çalıştığı cihazları kiraya vermek; Yazılımı ücretli bir ürün ya da hizmetin parçası
+olarak sunmak; Yazılımı ücret karşılığında başkaları için kurmak.
+
+4. YAPAMAYACAKLARINIZ
+
+Emredici hukukun bu sözleşmeden bağımsız olarak izin verdiği durumlar dışında (örneğin 5846 sayılı Fikir ve Sanat
+Eserleri Kanunu'nun 38. maddesinin ya da ülkenizin hukukunun hak sahibinin iznine gerek olmadan izin verdiği yedek
+kopya alma ya da birlikte çalışabilirliği sağlama gibi kullanımlar):
+- Yazılımı satamaz, kiralayamaz, ödünç veremez, alt lisans veremez, başka bir yolla dağıtamaz ya da 16. maddedeki
+  resmî kanallar dışında bir yerde indirmeye sunamazsınız;
 - Yazılımı, bu sözleşmenin izin verdiği kurma ve kullanma dışında kopyalayamazsınız;
 - Yazılımı değiştiremez, çeviremez, kaynak koda dönüştüremez (decompile), çözümleyemez (disassemble), tersine
   mühendislik yapamaz ya da ona dayanan eserler oluşturamazsınız;
+- Yazılımın değiştirilmiş sürümlerini oluşturamaz, kullanamaz ya da dağıtamaz; Yazılımı tamamen ya da kısmen başka
+  bir ad altında ya da kendi eseriniz olarak sunamazsınız;
+- Yazılımın lisans kabulünü, güncelleme denetimlerini, eşleştirme onayını ya da içindeki diğer korumaları
+  atlatamaz veya devre dışı bırakamazsınız;
 - Yazılımdaki telif hakkı bildirimlerini, lisans metinlerini ya da markaları kaldıramaz veya değiştiremezsiniz;
 - Yazılımı yasalara ya da başkalarının haklarına aykırı biçimde kullanamazsınız.
 
-3. MÜLKİYET
+GitHub'ın hizmet koşulları, GitHub'daki herkese açık indirme deposunu görüntülemenize ya da çatallamanıza (fork) izin
+verebilir. Bu, size Yazılım üzerinde başka hiçbir hak vermez.
 
-Yazılım satılmaz, lisanslanır. Yayımlanmamış kaynak kodu dahil Yazılım üzerindeki tüm haklar lisans verene
-aittir. Bu sözleşmede açıkça verilmeyen tüm haklar saklıdır.
+5. MÜLKİYET
 
-4. AÇIK KAYNAK BİLEŞENLER
+Yazılım satılmaz, lisanslanır. 6. ve 7. maddelerde belirtilen ve kendi hak sahiplerine ait olan üçüncü kişi
+unsurları dışında, kaynak kodu, tasarımı ve adı dahil Yazılım üzerindeki tüm haklar lisans verene aittir. Bu
+sözleşmede açıkça verilmeyen tüm haklar saklıdır.
 
-Yazılım, lisanslarıyla birlikte THIRD-PARTY-NOTICES.md dosyasında (kurulu uygulamanın yanında ve indirme
-sayfasında) listelenen açık kaynak bileşenler içerir. Bu bileşenler kendi lisanslarına tabidir ve bu sözleşmedeki
-hiçbir hüküm o lisanslardan doğan haklarınızı kısıtlamaz.
+6. AÇIK KAYNAK BİLEŞENLER
 
-5. OYUNLARINIZ
+Yazılım, lisanslarıyla birlikte THIRD-PARTY-NOTICES.md dosyasında (kurulu uygulamanın yanında ve indirme sayfasında)
+listelenen açık kaynak bileşenler içerir. Bu bileşenler kendi lisanslarına tabidir ve bu sözleşmedeki hiçbir hüküm o
+lisanslardan doğan haklarınızı kısıtlamaz.
 
-Yazılım Euro Truck Simulator 2 ve American Truck Simulator ile çalışır. Oyunun size ait yasal bir kopyası
-gerekir. Yazılım, haritalarını oluşturmak ve verilerinizi göstermek için kendi bilgisayarınızdaki kurulu oyunun
-dosyalarını ve oyun kayıtlarınızı okur; Yazılımla birlikte hiçbir oyun içeriği dağıtılmaz. Kurulum programı
-Yazılımın telemetri eklentisini bulduğu oyunlara ekler; Yazılım kaldırıldığında eklenti de kaldırılır.
+7. OYUNLARINIZ VE İÇERİKLERİ
+
+Yazılım Euro Truck Simulator 2 ve American Truck Simulator ile çalışır. Oyunun size ait yasal bir kopyası gerekir.
+Yazılım, haritalarını oluşturmak ve verilerinizi göstermek için kendi bilgisayarınızdaki kurulu oyunun dosyalarını
+ve oyun kayıtlarınızı okur; oyun kayıtlarınızı değiştirmez ve Yazılımla birlikte hiçbir oyun içeriği dağıtılmaz.
+Kurulum programı Yazılımın telemetri eklentisini bulduğu oyunlara ekler, Yazılım kaldırıldığında eklenti de
+kaldırılır; Yazılım oyunun eklenti klasöründeki başka hiçbir dosyaya dokunmaz.
+
+Oyunlar ile haritaları, modelleri, dokuları, sesleri ve diğer içerikleri SCS Software'e ve onun lisans verenlerine
+aittir. Bu sözleşme size bu içerik üzerinde hiçbir hak vermez. Yazılımın oyununuzdan oluşturduğu haritalar ve diğer
+veriler, Yazılımla birlikte kendi cihazlarınızda kendi kullanımınız içindir; bunları dağıtmayın. Oyunun kendi
+lisans sözleşmesine ve oyunu satın aldığınız mağazanın koşullarına uymanız gerekir.
 
 The Rig Buddy'nin SCS Software ile hiçbir bağlantısı yoktur; SCS Software tarafından onaylanmamış ya da
 desteklenmemiştir. Euro Truck Simulator 2 ve American Truck Simulator, SCS Software'in markalarıdır. Diğer tüm
 markalar sahiplerine aittir.
 
-6. VERİLERİNİZ
+8. YALNIZCA SİMÜLASYON İÇİNDİR
 
-Yazılımda hesap yoktur ve Yazılım sizinle, bilgisayarınızla ya da oyunlarınızla ilgili hiçbir şeyi lisans verene
-ya da başka birine göndermez. Verileriniz bilgisayarınızda kalır ve yalnızca bilgisayarınız ile kendi ağınızda
-bağladığınız mobil cihazlar arasında taşınır. Yazılım internete yalnızca güncellemelerini denetlemek ve indirmek
-için ve oyun içi radyoyu dinlerken şarkı adını radyo istasyonunun yayınından okumak için bağlanır.
+Yazılım yalnızca kamyon simülasyonu oyunlarıyla kullanılmak için yapılmıştır. Haritaları, rotaları, hız sınırları,
+uyarıları ve diğer bilgileri oyundan gelir ve yanlış olabilir. Yazılımı ya da ondan gelen herhangi bir bilgiyi
+gerçek bir aracı sürmek ya da gerçek bir araçla yol bulmak için veya bir hatanın yaralanmaya, ölüme ya da mala zarar
+gelmesine yol açabileceği herhangi bir amaçla kullanmayın. Gerçek bir araç sürerken mobil uygulamayı kullanmayın.
 
-7. GÜNCELLEMELER
+9. AĞINIZ VE CİHAZLARINIZ
 
-Yazılım güncellemeleri denetler; bunları indirebilir ve kurabilir. Kendi koşullarıyla gelmediği sürece her
-güncelleme bu sözleşmeye tabidir.
+Windows uygulaması çalıştığı sürece hizmetlerini yerel ağınızdaki mobil cihazlara sunar (TCP 62840 ve 62843
+numaralı portlar, UDP 62846 numaralı port). Yazılımı yalnızca ev ağınız gibi güvendiğiniz ağlarda kullanın ve bu
+portları internetten erişilebilir hâle getirmeyin (örneğin port yönlendirme ile). Yeni bir mobil cihaz ancak siz
+Windows uygulamasında izin verdikten sonra eşleşir; yalnızca kendi cihazlarınıza izin verin, çünkü eşleşmiş bir
+cihaz Yazılımın gösterdiği oyun verilerini görebilir, buton kutusuyla oyunda tuşlara basabilir ve müzik çalarınızı
+yönetebilir. Tüm eşleşmeleri uygulamadan istediğiniz zaman silebilirsiniz. Bilgisayarınızın, cihazlarınızın ve
+ağınızın güvenliğinden siz sorumlusunuz.
 
-8. GARANTİ VERİLMEMESİ
+10. VERİLERİNİZ VE GİZLİLİK
 
-Yazılım, yasanın izin verdiği ölçüde, satılabilirlik, belirli bir amaca uygunluk ve hak ihlali olmaması dahil
-açık ya da örtülü hiçbir garanti verilmeksizin "olduğu gibi" sunulur. Lisans veren, Yazılımın hatasız olacağını
-ya da her oyun sürümü, mod, cihaz veya ağ ile çalışacağını taahhüt etmez. Bir oyun güncellemesi, Yazılım
-güncellenene kadar çalışmasını engelleyebilir.
+Yazılımda hesap yoktur ve Yazılım lisans verene hiçbir kişisel veri göndermez; lisans veren verilerinizi almaz ve
+saklamaz. Ayarlarınız, eşleşmiş cihazlar ve oyununuzdan oluşturulan haritalar gibi verileriniz bilgisayarınızda kalır
+ve yalnızca bilgisayarınız ile kendi ağınızda eşleştirdiğiniz mobil cihazlar arasında taşınır. Verileriniz size
+aittir.
 
-9. SORUMLULUĞUN SINIRLANDIRILMASI
+Yazılım internete yalnızca şu amaçlarla bağlanır:
+- güncellemelerini GitHub'dan denetlemek ve indirmek (GitHub, Inc. IP adresinizi ve isteğin teknik verilerini kendi
+  gizlilik bildirimine göre görür);
+- oyunda bir internet radyosunu dinlerken şarkı adını radyo istasyonunun yayınından okumak (istasyon IP adresinizi
+  görür).
 
-Yasanın izin verdiği ölçüde lisans veren, Yazılımdan ya da kullanımından doğan dolaylı, arızi, özel ya da
-sonuçsal zararlardan veya veri, oyun kaydı, kâr ya da kullanım kaybından, bu zararların olasılığı kendisine
-bildirilmiş olsa bile, sorumlu değildir. Sorumluluğun kaldırılamadığı durumlarda sorumluluk, Yazılım için ödemiş
-olduğunuz tutarla (varsa) sınırlıdır. Bu sözleşmedeki hiçbir hüküm, yasa gereği sınırlanamayan bir sorumluluğu
-sınırlamaz.
+Gizlilik Politikası (PRIVACY.md, indirme sayfasında) bunu ayrıntılı olarak açıklar. Yazılım oyun kayıtlarınızı okur
+ama değiştirmez; yine de oyun kayıtlarınızın ve diğer önemli verilerinizin yedeğini alın.
 
-10. SONA ERME
+11. GÜNCELLEMELER VE DESTEK
 
-Bu sözleşme sona erene kadar yürürlükte kalır. Sözleşmeyi ihlal ederseniz kendiliğinden sona erer. Yazılımı
-kaldırarak sözleşmeyi istediğiniz zaman sona erdirebilirsiniz. Sözleşme sona erdiğinde Yazılımı kullanmayı
-bırakmalı ve kaldırmalısınız. 3, 4, 8, 9 ve 11. maddeler sözleşmenin sona ermesinden sonra da geçerlidir.
+Windows uygulaması güncellemeleri denetler; bunları kendiliğinden indirip kurabilir. Güncellemeleri ayarlarından
+kendiniz de denetleyebilirsiniz. Her güncelleme, onunla birlikte gelen sözleşme sürümüne tabidir.
 
-11. UYGULANACAK HUKUK VE YETKİLİ MAHKEMELER
+Lisans verenin güncelleme, düzeltme, destek ya da bakım sağlama, Yazılımı herhangi bir oyun sürümü, mod, cihaz veya
+ağ ile uyumlu tutma ya da Yazılımı geliştirmeye veya dağıtmaya devam etme yükümlülüğü yoktur. Lisans veren Yazılımı
+geliştirmeyi ya da dağıtmayı istediği zaman bırakabilir.
 
-Bu sözleşme Türkiye Cumhuriyeti hukukuna tabidir. Uyuşmazlıklar Türkiye Cumhuriyeti mahkemelerinde çözülür.
-Tüketiciyseniz bu hüküm, yaşadığınız ülkenin emredici hukukunun size tanıdığı korumaları ortadan kaldırmaz.
+12. GARANTİ VERİLMEMESİ
 
-12. GENEL HÜKÜMLER
+Yasanın izin verdiği ölçüde Yazılım, satılabilirlik, belirli bir amaca uygunluk ve hak ihlali olmaması dahil açık ya
+da örtülü hiçbir garanti verilmeksizin "olduğu gibi" sunulur. Lisans veren, Yazılımın hatasız olacağını ya da her
+oyun sürümü, mod, cihaz veya ağ ile çalışacağını taahhüt etmez; bir oyun güncellemesi, Yazılım güncellenene kadar
+çalışmasını engelleyebilir. Bu sözleşmedeki hiçbir hüküm, tüketicinin emredici hukuktan doğan haklarını kısıtlamaz.
 
-Bu sözleşmenin herhangi bir hükmü uygulanamaz bulunursa geri kalanı yürürlükte kalır. Lisans veren bu sözleşmeyi
-Yazılımın gelecekteki sürümleri için değiştirebilir; her sürümle birlikte gelen metin o sürüme uygulanır. Bu
-sözleşme, Yazılımla ilgili olarak sizinle lisans veren arasındaki anlaşmanın tamamıdır.
+13. SORUMLULUK
 
-Bu sözleşme Türkçe olarak yapılmıştır. Diğer dillerdeki metinler kolaylık sağlamak için sunulan çevirilerdir. Türkçe
-metin ile bir çeviri arasında fark olması durumunda Türkçe metin geçerlidir.
+Yasanın izin verdiği ölçüde lisans veren, Yazılımdan ya da kullanımından doğan dolaylı, arızi, özel ya da sonuçsal
+zararlardan veya veri, oyun kaydı, kâr ya da kullanım kaybından sorumlu değildir.
 
-Sorular için indirme sayfası: https://github.com/okokbudak/the-rig-buddy-releases
+Bu sözleşmedeki hiçbir hüküm; kast ya da ağır ihmalden doğan sorumluluğu (6098 sayılı Türk Borçlar Kanunu'nun 115.
+maddesi), ölüm ya da bedensel zarardan doğan sorumluluğu veya emredici hukuka göre kaldırılamayan ya da
+sınırlanamayan herhangi bir sorumluluğu kaldırmaz veya sınırlamaz.
+
+14. SONA ERME
+
+Yazılımı kaldırarak bu sözleşmeyi istediğiniz zaman sona erdirebilirsiniz.
+
+Bu sözleşmeyi esaslı biçimde ihlal ederseniz lisans veren bildirimde bulunarak lisansınızı sona erdirebilir. İhlalin
+giderilmesi mümkünse lisans veren önce size bildirimde bulunur ve ihlali gidermeniz için en az 15 gün süre verir.
+Yazılımı dağıtarak, değiştirilmiş sürümlerini oluşturarak ya da dağıtarak veya korumalarını atlatarak 4. maddenin
+ihlali giderilebilir bir ihlal değildir ve lisansınızı derhâl sona erdirir.
+
+Sözleşme sona erdiğinde Yazılımı kullanmayı bırakmalı ve kaldırmalısınız. 5, 6, 7, 12, 13, 15 ve 17. maddeler
+sözleşmenin sona ermesinden sonra da geçerlidir.
+
+15. UYGULANACAK HUKUK VE YETKİLİ MERCİLER
+
+Bu sözleşme, kanunlar ihtilafı kuralları hariç olmak üzere Türkiye Cumhuriyeti hukukuna tabidir. Uyuşmazlıklar
+Türkiye Cumhuriyeti mahkemeleri ve icra daireleri tarafından çözülür.
+
+Tüketiciyseniz bu madde, yaşadığınız ülkenin emredici hukukunun size tanıdığı korumayı ya da o hukukun yetkili
+kıldığı tüketici mercilerine ve mahkemelerine başvurma hakkınızı ortadan kaldırmaz. Türkiye'de bu merciler, 6502
+sayılı Tüketicinin Korunması Hakkında Kanun uyarınca tüketici hakem heyetleri ve tüketici mahkemeleridir.
+
+16. RESMÎ KANALLAR
+
+Yazılımın resmî kanalları indirme sayfası (https://github.com/okokbudak/the-rig-buddy-releases), Yazılımın kendi
+güncelleme işlevi ve lisans verenin bu sayfada duyurduğu uygulama mağazalarıdır. Başka yerlerden edinilen kopyalar
+değiştirilmiş ya da güvensiz olabilir.
+
+17. DEĞİŞİKLİKLER VE GENEL HÜKÜMLER
+
+Lisans veren bu sözleşmeyi Yazılımın gelecekteki sürümleri için değiştirebilir. Değiştirilen sözleşme yeni bir
+sürüm numarası ve tarih taşır; Yazılım, birlikte geldiği sürümü kullanmanızdan önce onu size gösterir ve kabul
+etmenizi ister. Kabul etmiyorsanız o sürümü kullanmayın. Daha önce kabul ettiğiniz bir sözleşme sürümü, birlikte
+geldiği Yazılım sürümlerine uygulanmaya devam eder.
+
+Bu sözleşmenin herhangi bir hükmü uygulanamaz bulunursa geri kalanı yürürlükte kalır. Lisans verenin bir hakkını
+kullanmaması o haktan vazgeçtiği anlamına gelmez. Bu sözleşmeyi başkasına devredemezsiniz; lisans veren bu sözleşmeyi
+Yazılım üzerindeki haklarını devralan kişiye devredebilir. Bu sözleşme, Yazılımla ilgili olarak sizinle lisans veren arasındaki anlaşmanın
+tamamıdır.
+
+Sorular, bildirimler ve talepler için indirme sayfası: https://github.com/okokbudak/the-rig-buddy-releases (Issues).

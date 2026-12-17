@@ -59,10 +59,11 @@ Once installed, the app updates itself: you never need to come back here for a n
 
 1. Run **The-Rig-Buddy-Setup-x.y.z.exe**.
 2. **If Windows shows "Windows protected your PC"**: click **More info**, then **Run anyway**.
-   The installer is not signed with a paid certificate yet, so Windows does not know the publisher; the app is
-   safe to run. You may see this again for a new version you download by hand (updates from inside the app do not
-   ask).
-3. Read and accept the licence agreement (from version 0.1.9 on).
+   The installer is not signed with a paid code-signing certificate yet, so Windows does not know the publisher.
+   Download it only from this page. To check that your file is the one published, compare its SHA-256 (in
+   PowerShell: `Get-FileHash .\The-Rig-Buddy-Setup-x.y.z.exe`) with the one in the release's notes. You may see
+   this warning again for a new version you download by hand (updates from inside the app do not ask).
+3. Read and accept the licence agreement (from version 0.1.9 on; the app asks again when the agreement changes).
 4. Choose the folder (the default, in your user folder, needs no administrator rights) and click **Install**.
 5. The installer puts the Rig Buddy telemetry plugin into every ETS2 and ATS it finds through Steam
    (`bin\win_x64\plugins`). If a game lives in a folder only administrators may change (such as Program Files),
@@ -92,12 +93,14 @@ Then start the game. On its first start with the plugin, the game shows a messag
 ## Connect your phone or tablet
 
 1. Connect the phone or tablet to the same Wi-Fi as the PC.
-2. Open the mobile app. It finds the PC on the network and pairs with it by itself.
+2. Open the mobile app and accept its licence agreement. It finds the PC on the network and asks to pair.
 3. If it does not find it, type the address shown under **Mobile devices connect to this address** (Overview) in
    the app's settings.
+4. On the PC, The Rig Buddy shows **A device asks to pair** with the device's network address (Windows also shows
+   a notification). Click **Allow** if it is your own phone or tablet, **Refuse** if not (from version 0.1.9 on).
 
 A device pairs once and stays paired across restarts. *Overview → Forget pairings* removes every paired device;
-they pair again the next time they connect.
+they ask again the next time they connect.
 
 ## The window
 
@@ -177,21 +180,29 @@ The maps built from your game stay in the *Map files* folder until you delete it
 | **The game crashes at start** | Try once without other plugins or graphics mods in `bin\win_x64` to find the one at fault. |
 | **Anything else** | *Overview → Open logs*, and send the latest log with what happened. |
 
-## Licence
+## Licence, privacy and security
 
-The Rig Buddy is free to use and proprietary: see the licence agreement. It is made in Turkish, and the
-[Turkish text](LICENSE) is the binding one; translations: [English](licence/license_en.txt),
+The Rig Buddy is free to use and proprietary: see the licence agreement (version 1.0). It is made in Turkish, and
+the [Turkish text](LICENSE) is the binding one; translations: [English](licence/license_en.txt),
 [Deutsch](licence/license_de.txt), [Русский](licence/license_ru.txt), [Português](licence/license_pt_PT.txt),
 [Español](licence/license_es.txt), [Français](licence/license_fr.txt). It is built with open-source components, credited with
 their licences in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). From version 0.1.9 on, the installer shows the
 agreement for you to accept, and puts both files in the installation folder (under `resources`).
 
+The [privacy policy](PRIVACY.md) says what the apps keep and where: there are no accounts and no analytics, and we
+receive no personal data. To report a security problem, see [SECURITY.md](SECURITY.md).
+
 ## Network
 
-The app listens only on your local network: TCP **62840** (navigation), TCP **62843** (mobile data and map) and
-UDP **62846** (finding the PC). It goes online only to check this page for updates and, while you listen to the
-in-game radio, to read the song title from the station's stream. Nothing about you, your PC or your saves is sent
-anywhere.
+The app's services are for your local network: TCP **62840** (navigation), TCP **62843** (mobile data and map) and
+UDP **62846** (finding the PC); allow them in Windows Firewall on private networks only. The data between the PC and your devices is not encrypted, so use it on networks you
+trust, such as your home network, and do not forward these ports to the internet. It goes online only to check this
+page for updates and, while you listen to an internet radio station in the game, to read the song title from the
+station's stream (GitHub and the station see your IP address). Nothing about you, your PC or your saves is sent to
+us.
+
+The Rig Buddy is for simulation only: do not use it, or anything it shows, to drive or find your way in a real
+vehicle.
 
 ---
 
