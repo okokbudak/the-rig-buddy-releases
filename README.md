@@ -179,7 +179,10 @@ The maps built from your game stay in the *Map files* folder until you delete it
 
 ## Licence
 
-The Rig Buddy is free to use and proprietary: see the [licence agreement](LICENSE). It is built with open-source components, credited with
+The Rig Buddy is free to use and proprietary: see the licence agreement. It is made in Turkish, and the
+[Turkish text](LICENSE) is the binding one; translations: [English](licence/license_en.txt),
+[Deutsch](licence/license_de.txt), [Русский](licence/license_ru.txt), [Português](licence/license_pt_PT.txt),
+[Español](licence/license_es.txt), [Français](licence/license_fr.txt). It is built with open-source components, credited with
 their licences in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). From version 0.1.9 on, the installer shows the
 agreement for you to accept, and puts both files in the installation folder (under `resources`).
 

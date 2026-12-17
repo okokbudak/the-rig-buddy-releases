@@ -1,0 +1,105 @@
+THE RIG BUDDY - CONTRAT DE LICENCE UTILISATEUR FINAL
+
+Copyright (C) 2026 Orhan Kökbudak. Tous droits réservés.
+
+Le présent contrat est conclu entre vous et Orhan Kökbudak (« le concédant ») et couvre The Rig Buddy : l'application
+Windows, le programme d'installation, le plugin de jeu, l'application mobile, leurs mises à jour et leur
+documentation (« le Logiciel »). En installant ou en utilisant le Logiciel, vous acceptez le présent contrat. Si
+vous ne l'acceptez pas, n'installez pas et n'utilisez pas le Logiciel.
+
+1. LICENCE
+
+Le concédant vous accorde une licence personnelle, non exclusive, non transférable et révocable d'installer et
+d'utiliser le Logiciel, gratuitement, sur les ordinateurs et appareils mobiles que vous possédez ou contrôlez, pour
+votre propre usage.
+
+Le Logiciel est gratuit pour l'instant. Le concédant pourra proposer à l'avenir des versions payantes, des
+fonctionnalités payantes ou des abonnements. Tout paiement ne sera demandé qu'à des conditions que vous verrez et
+accepterez avant de payer ; il ne s'applique pas à ce que vous utilisez déjà gratuitement en vertu du présent
+contrat.
+
+2. CE QUE VOUS NE POUVEZ PAS FAIRE
+
+Sauf lorsque la loi l'autorise indépendamment du présent contrat, vous ne pouvez pas :
+- vendre, louer, prêter, concéder en sous-licence ou distribuer de toute autre manière le Logiciel, ni le proposer
+  au téléchargement ailleurs que sur les propres pages du concédant ;
+- copier le Logiciel, sauf pour l'installer et l'utiliser comme le permet le présent contrat ;
+- modifier, traduire, décompiler, désassembler ou faire de l'ingénierie inverse du Logiciel, ni créer des œuvres
+  fondées sur celui-ci ;
+- supprimer ou modifier les mentions de droits d'auteur, textes de licence ou marques du Logiciel ;
+- utiliser le Logiciel d'une manière contraire à la loi ou aux droits d'autrui.
+
+3. PROPRIÉTÉ
+
+Le Logiciel est concédé sous licence, et non vendu. Tous les droits sur le Logiciel, y compris son code source, qui
+n'est pas publié, appartiennent au concédant. Tous les droits qui ne sont pas expressément accordés par le présent
+contrat sont réservés.
+
+4. COMPOSANTS OPEN SOURCE
+
+Le Logiciel comprend des composants open source, énumérés avec leurs licences dans THIRD-PARTY-NOTICES.md (à côté de
+l'application installée et sur la page de téléchargement). Ces composants sont régis par leurs propres licences, et
+rien dans le présent contrat ne limite les droits qu'elles vous confèrent.
+
+5. VOS JEUX
+
+Le Logiciel fonctionne avec Euro Truck Simulator 2 et American Truck Simulator. Vous avez besoin de votre propre
+copie légitime du jeu. Le Logiciel lit les fichiers du jeu installé et vos sauvegardes sur votre propre ordinateur
+pour construire ses cartes et afficher vos données ; aucun contenu du jeu n'est distribué avec lui. Le programme
+d'installation ajoute le plugin de télémétrie du Logiciel aux jeux qu'il trouve, et la désinstallation le retire.
+
+The Rig Buddy n'est ni affilié à SCS Software, ni approuvé ou parrainé par elle. Euro Truck Simulator 2 et American
+Truck Simulator sont des marques de SCS Software. Toutes les autres marques appartiennent à leurs propriétaires.
+
+6. VOS DONNÉES
+
+Le Logiciel n'a pas de compte et n'envoie rien vous concernant, ni votre ordinateur ni vos jeux, au concédant ou à
+qui que ce soit. Vos données restent sur votre ordinateur et ne circulent qu'entre celui-ci et les appareils mobiles
+que vous connectez sur votre propre réseau. Le Logiciel ne se connecte à Internet que pour rechercher et télécharger
+ses mises à jour et, lorsque vous écoutez la radio du jeu, pour lire le titre de la chanson dans le flux de la
+station de radio.
+
+7. MISES À JOUR
+
+Le Logiciel recherche des mises à jour et peut les télécharger et les installer. Une mise à jour est régie par le
+présent contrat, sauf si elle est accompagnée de ses propres conditions.
+
+8. ABSENCE DE GARANTIE
+
+Le Logiciel est fourni « tel quel », sans garantie d'aucune sorte, expresse ou implicite, y compris les garanties de
+qualité marchande, d'adéquation à un usage particulier et d'absence de contrefaçon, dans la mesure permise par la
+loi. Le concédant ne garantit pas que le Logiciel sera exempt d'erreurs ni qu'il fonctionnera avec toutes les
+versions du jeu, mods, appareils ou réseaux. Une mise à jour du jeu peut empêcher le Logiciel de fonctionner jusqu'à
+sa propre mise à jour.
+
+9. LIMITATION DE RESPONSABILITÉ
+
+Dans la mesure permise par la loi, le concédant n'est pas responsable des dommages indirects, accessoires,
+spéciaux ou consécutifs, ni de la perte de données, de sauvegardes, de bénéfices ou d'usage, résultant du Logiciel
+ou de son utilisation, même s'il a été informé de leur possibilité. Lorsque la responsabilité ne peut être exclue,
+elle est limitée au montant que vous avez payé pour le Logiciel, le cas échéant. Rien dans le présent contrat ne
+limite une responsabilité qui ne peut l'être en vertu de la loi.
+
+10. RÉSILIATION
+
+Le présent contrat reste en vigueur jusqu'à ce qu'il prenne fin. Il prend fin automatiquement si vous le violez.
+Vous pouvez y mettre fin à tout moment en désinstallant le Logiciel. Lorsqu'il prend fin, vous devez cesser
+d'utiliser le Logiciel et le supprimer. Les articles 3, 4, 8, 9 et 11 survivent à la fin du présent contrat.
+
+11. DROIT APPLICABLE ET JURIDICTION
+
+Le présent contrat est régi par le droit de la République de Turquie. Les litiges sont tranchés par les tribunaux
+de la République de Turquie. Si vous êtes un consommateur, cela ne vous prive d'aucune protection que vous accorde
+la loi impérative du pays où vous résidez.
+
+12. DISPOSITIONS GÉNÉRALES
+
+Si une disposition du présent contrat est jugée inapplicable, le reste demeure en vigueur. Le concédant peut
+modifier le présent contrat pour les futures versions du Logiciel ; à chaque version s'applique le texte qui
+l'accompagne. Le présent contrat constitue l'intégralité de l'accord entre vous et le concédant concernant le
+Logiciel.
+
+Le présent contrat est conclu en turc. Les textes dans d'autres langues, y compris celui-ci, sont des traductions
+fournies par commodité. En cas de divergence entre une traduction et le texte turc, le texte turc prévaut.
+
+Questions : via la page de téléchargement, https://github.com/okokbudak/the-rig-buddy-releases

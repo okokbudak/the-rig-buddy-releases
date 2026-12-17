@@ -1,0 +1,100 @@
+THE RIG BUDDY - SON KULLANICI LİSANS SÖZLEŞMESİ
+
+Telif Hakkı (C) 2026 Orhan Kökbudak. Tüm hakları saklıdır.
+
+Bu sözleşme sizinle Orhan Kökbudak ("lisans veren") arasında yapılır ve The Rig Buddy'yi kapsar: Windows
+uygulaması, kurulum programı, oyun eklentisi, mobil uygulama, bunların güncellemeleri ve belgeleri ("Yazılım").
+Yazılımı kurarak ya da kullanarak bu sözleşmeyi kabul etmiş olursunuz. Kabul etmiyorsanız Yazılımı kurmayın ve
+kullanmayın.
+
+1. LİSANS
+
+Lisans veren size, Yazılımı sahibi olduğunuz ya da kullanımınızda olan bilgisayar ve mobil cihazlara kendi
+kullanımınız için ücretsiz olarak kurma ve kullanma hakkı veren kişisel, münhasır olmayan, devredilemez ve geri
+alınabilir bir lisans verir.
+
+Yazılım şimdilik ücretsizdir. Lisans veren ileride ücretli sürümler, ücretli özellikler ya da abonelikler
+sunabilir. Herhangi bir ödeme ancak ödemeden önce görüp kabul ettiğiniz koşullarla istenir; bu sözleşme
+kapsamında ücretsiz kullandığınız şeyler için geriye dönük ödeme istenmez.
+
+2. YAPAMAYACAKLARINIZ
+
+Yasanın bu sözleşmeden bağımsız olarak izin verdiği durumlar dışında:
+- Yazılımı satamaz, kiralayamaz, ödünç veremez, alt lisans veremez, başka bir yolla dağıtamaz ya da lisans
+  verenin kendi sayfaları dışında bir yerde indirmeye sunamazsınız;
+- Yazılımı, bu sözleşmenin izin verdiği kurma ve kullanma dışında kopyalayamazsınız;
+- Yazılımı değiştiremez, çeviremez, kaynak koda dönüştüremez (decompile), çözümleyemez (disassemble), tersine
+  mühendislik yapamaz ya da ona dayanan eserler oluşturamazsınız;
+- Yazılımdaki telif hakkı bildirimlerini, lisans metinlerini ya da markaları kaldıramaz veya değiştiremezsiniz;
+- Yazılımı yasalara ya da başkalarının haklarına aykırı biçimde kullanamazsınız.
+
+3. MÜLKİYET
+
+Yazılım satılmaz, lisanslanır. Yayımlanmamış kaynak kodu dahil Yazılım üzerindeki tüm haklar lisans verene
+aittir. Bu sözleşmede açıkça verilmeyen tüm haklar saklıdır.
+
+4. AÇIK KAYNAK BİLEŞENLER
+
+Yazılım, lisanslarıyla birlikte THIRD-PARTY-NOTICES.md dosyasında (kurulu uygulamanın yanında ve indirme
+sayfasında) listelenen açık kaynak bileşenler içerir. Bu bileşenler kendi lisanslarına tabidir ve bu sözleşmedeki
+hiçbir hüküm o lisanslardan doğan haklarınızı kısıtlamaz.
+
+5. OYUNLARINIZ
+
+Yazılım Euro Truck Simulator 2 ve American Truck Simulator ile çalışır. Oyunun size ait yasal bir kopyası
+gerekir. Yazılım, haritalarını oluşturmak ve verilerinizi göstermek için kendi bilgisayarınızdaki kurulu oyunun
+dosyalarını ve oyun kayıtlarınızı okur; Yazılımla birlikte hiçbir oyun içeriği dağıtılmaz. Kurulum programı
+Yazılımın telemetri eklentisini bulduğu oyunlara ekler; Yazılım kaldırıldığında eklenti de kaldırılır.
+
+The Rig Buddy'nin SCS Software ile hiçbir bağlantısı yoktur; SCS Software tarafından onaylanmamış ya da
+desteklenmemiştir. Euro Truck Simulator 2 ve American Truck Simulator, SCS Software'in markalarıdır. Diğer tüm
+markalar sahiplerine aittir.
+
+6. VERİLERİNİZ
+
+Yazılımda hesap yoktur ve Yazılım sizinle, bilgisayarınızla ya da oyunlarınızla ilgili hiçbir şeyi lisans verene
+ya da başka birine göndermez. Verileriniz bilgisayarınızda kalır ve yalnızca bilgisayarınız ile kendi ağınızda
+bağladığınız mobil cihazlar arasında taşınır. Yazılım internete yalnızca güncellemelerini denetlemek ve indirmek
+için ve oyun içi radyoyu dinlerken şarkı adını radyo istasyonunun yayınından okumak için bağlanır.
+
+7. GÜNCELLEMELER
+
+Yazılım güncellemeleri denetler; bunları indirebilir ve kurabilir. Kendi koşullarıyla gelmediği sürece her
+güncelleme bu sözleşmeye tabidir.
+
+8. GARANTİ VERİLMEMESİ
+
+Yazılım, yasanın izin verdiği ölçüde, satılabilirlik, belirli bir amaca uygunluk ve hak ihlali olmaması dahil
+açık ya da örtülü hiçbir garanti verilmeksizin "olduğu gibi" sunulur. Lisans veren, Yazılımın hatasız olacağını
+ya da her oyun sürümü, mod, cihaz veya ağ ile çalışacağını taahhüt etmez. Bir oyun güncellemesi, Yazılım
+güncellenene kadar çalışmasını engelleyebilir.
+
+9. SORUMLULUĞUN SINIRLANDIRILMASI
+
+Yasanın izin verdiği ölçüde lisans veren, Yazılımdan ya da kullanımından doğan dolaylı, arızi, özel ya da
+sonuçsal zararlardan veya veri, oyun kaydı, kâr ya da kullanım kaybından, bu zararların olasılığı kendisine
+bildirilmiş olsa bile, sorumlu değildir. Sorumluluğun kaldırılamadığı durumlarda sorumluluk, Yazılım için ödemiş
+olduğunuz tutarla (varsa) sınırlıdır. Bu sözleşmedeki hiçbir hüküm, yasa gereği sınırlanamayan bir sorumluluğu
+sınırlamaz.
+
+10. SONA ERME
+
+Bu sözleşme sona erene kadar yürürlükte kalır. Sözleşmeyi ihlal ederseniz kendiliğinden sona erer. Yazılımı
+kaldırarak sözleşmeyi istediğiniz zaman sona erdirebilirsiniz. Sözleşme sona erdiğinde Yazılımı kullanmayı
+bırakmalı ve kaldırmalısınız. 3, 4, 8, 9 ve 11. maddeler sözleşmenin sona ermesinden sonra da geçerlidir.
+
+11. UYGULANACAK HUKUK VE YETKİLİ MAHKEMELER
+
+Bu sözleşme Türkiye Cumhuriyeti hukukuna tabidir. Uyuşmazlıklar Türkiye Cumhuriyeti mahkemelerinde çözülür.
+Tüketiciyseniz bu hüküm, yaşadığınız ülkenin emredici hukukunun size tanıdığı korumaları ortadan kaldırmaz.
+
+12. GENEL HÜKÜMLER
+
+Bu sözleşmenin herhangi bir hükmü uygulanamaz bulunursa geri kalanı yürürlükte kalır. Lisans veren bu sözleşmeyi
+Yazılımın gelecekteki sürümleri için değiştirebilir; her sürümle birlikte gelen metin o sürüme uygulanır. Bu
+sözleşme, Yazılımla ilgili olarak sizinle lisans veren arasındaki anlaşmanın tamamıdır.
+
+Bu sözleşme Türkçe olarak yapılmıştır. Diğer dillerdeki metinler kolaylık sağlamak için sunulan çevirilerdir. Türkçe
+metin ile bir çeviri arasında fark olması durumunda Türkçe metin geçerlidir.
+
+Sorular için indirme sayfası: https://github.com/okokbudak/the-rig-buddy-releases

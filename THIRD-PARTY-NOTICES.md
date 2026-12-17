@@ -1,6 +1,6 @@
 # Third-party notices
 
-The Rig Buddy is proprietary software (see LICENSE). It is built with the open-source components below, each under its own licence; their copyright notices and licence texts follow, as those licences require. Click a name to show its text.
+The Rig Buddy is proprietary software (see its licence agreement). It is built with the open-source components below, each under its own licence; their copyright notices and licence texts follow, as those licences require. Click a name to show its text.
 
 ## The Rig Buddy for Windows
 

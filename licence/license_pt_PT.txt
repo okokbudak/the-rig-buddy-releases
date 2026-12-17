@@ -1,0 +1,99 @@
+THE RIG BUDDY - CONTRATO DE LICENÇA DE UTILIZADOR FINAL
+
+Copyright (C) 2026 Orhan Kökbudak. Todos os direitos reservados.
+
+Este contrato é celebrado entre si e Orhan Kökbudak ("o licenciante") e abrange o The Rig Buddy: a aplicação para
+Windows, o instalador, o plugin do jogo, a aplicação móvel, as respetivas atualizações e documentação ("o
+Software"). Ao instalar ou utilizar o Software, aceita este contrato. Se não o aceitar, não instale nem utilize o
+Software.
+
+1. LICENÇA
+
+O licenciante concede-lhe uma licença pessoal, não exclusiva, intransmissível e revogável para instalar e utilizar
+o Software, gratuitamente, em computadores e dispositivos móveis que possua ou controle, para seu uso próprio.
+
+Por agora, o Software é gratuito. O licenciante poderá, no futuro, oferecer versões pagas, funcionalidades pagas
+ou subscrições. Qualquer pagamento só será pedido em condições que veja e aceite antes de pagar; não se aplica ao
+que já utiliza gratuitamente ao abrigo deste contrato.
+
+2. O QUE NÃO PODE FAZER
+
+Exceto quando a lei o permita independentemente deste contrato, não pode:
+- vender, alugar, emprestar, sublicenciar ou distribuir de outra forma o Software, nem disponibilizá-lo para
+  transferência em qualquer local que não as páginas do próprio licenciante;
+- copiar o Software, exceto para o instalar e utilizar conforme este contrato permite;
+- modificar, traduzir, descompilar, desmontar ou fazer engenharia inversa do Software, nem criar obras baseadas
+  nele;
+- remover ou alterar quaisquer avisos de direitos de autor, textos de licença ou marcas do Software;
+- utilizar o Software de forma que viole a lei ou os direitos de terceiros.
+
+3. PROPRIEDADE
+
+O Software é licenciado, não vendido. Todos os direitos sobre o Software, incluindo o seu código-fonte, que não é
+publicado, pertencem ao licenciante. Todos os direitos não expressamente concedidos neste contrato são reservados.
+
+4. COMPONENTES DE CÓDIGO ABERTO
+
+O Software inclui componentes de código aberto, enumerados com as respetivas licenças em THIRD-PARTY-NOTICES.md (ao
+lado da aplicação instalada e na página de transferência). Esses componentes regem-se pelas suas próprias licenças,
+e nada neste contrato limita os seus direitos ao abrigo delas.
+
+5. OS SEUS JOGOS
+
+O Software funciona com Euro Truck Simulator 2 e American Truck Simulator. Precisa da sua própria cópia legítima do
+jogo. O Software lê os ficheiros do jogo instalado e os seus jogos guardados no seu próprio computador para
+construir os seus mapas e mostrar os seus dados; nenhum conteúdo do jogo é distribuído com ele. O instalador
+adiciona o plugin de telemetria do Software aos jogos que encontra, e a desinstalação remove-o.
+
+O The Rig Buddy não está associado à SCS Software, nem é aprovado ou patrocinado por ela. Euro Truck Simulator 2 e
+American Truck Simulator são marcas da SCS Software. Todas as outras marcas pertencem aos respetivos titulares.
+
+6. OS SEUS DADOS
+
+O Software não tem conta e não envia nada sobre si, o seu computador ou os seus jogos ao licenciante nem a mais
+ninguém. Os seus dados ficam no seu computador e só circulam entre ele e os dispositivos móveis que ligar na sua
+própria rede. O Software só acede à internet para procurar e transferir as suas atualizações e, enquanto ouve o
+rádio do jogo, para ler o título da música a partir da emissão da estação de rádio.
+
+7. ATUALIZAÇÕES
+
+O Software procura atualizações e pode transferi-las e instalá-las. Uma atualização rege-se por este contrato, a
+menos que venha acompanhada de condições próprias.
+
+8. AUSÊNCIA DE GARANTIA
+
+O Software é fornecido "tal como está", sem garantia de qualquer tipo, expressa ou implícita, incluindo as
+garantias de comerciabilidade, adequação a um fim específico e não violação, na medida em que a lei o permita. O
+licenciante não promete que o Software esteja livre de erros nem que funcione com todas as versões do jogo, mods,
+dispositivos ou redes. Uma atualização do jogo pode impedir o Software de funcionar até que este seja atualizado.
+
+9. LIMITAÇÃO DE RESPONSABILIDADE
+
+Na medida em que a lei o permita, o licenciante não é responsável por quaisquer danos indiretos, acidentais,
+especiais ou consequenciais, nem pela perda de dados, jogos guardados, lucros ou utilização, decorrentes do
+Software ou da sua utilização, mesmo que tenha sido avisado da sua possibilidade. Quando a responsabilidade não
+puder ser excluída, fica limitada ao montante que pagou pelo Software, se o tiver pago. Nada neste contrato limita
+a responsabilidade que não possa ser limitada por lei.
+
+10. CESSAÇÃO
+
+Este contrato vigora até cessar. Cessa automaticamente se o violar. Pode pôr-lhe termo a qualquer momento
+desinstalando o Software. Quando cessar, deve deixar de utilizar o Software e removê-lo. As secções 3, 4, 8, 9 e 11
+mantêm-se em vigor após a cessação deste contrato.
+
+11. LEI APLICÁVEL E TRIBUNAIS
+
+Este contrato rege-se pelas leis da República da Turquia. Os litígios são resolvidos pelos tribunais da República
+da Turquia. Se for consumidor, isto não lhe retira qualquer proteção conferida pela lei imperativa do país onde
+reside.
+
+12. DISPOSIÇÕES GERAIS
+
+Se alguma parte deste contrato for considerada inaplicável, o restante mantém-se em vigor. O licenciante pode
+alterar este contrato para versões futuras do Software; a cada versão aplica-se o texto que a acompanha. Este
+contrato constitui o acordo integral entre si e o licenciante relativamente ao Software.
+
+Este contrato é celebrado em turco. Os textos noutras línguas, incluindo este, são traduções fornecidas por
+conveniência. Se uma tradução divergir do texto em turco, prevalece o texto em turco.
+
+Questões: através da página de transferência, https://github.com/okokbudak/the-rig-buddy-releases

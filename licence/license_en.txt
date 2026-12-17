@@ -1,0 +1,97 @@
+THE RIG BUDDY - END USER LICENCE AGREEMENT
+
+Copyright (C) 2026 Orhan Kökbudak. All rights reserved.
+
+This agreement is between you and Orhan Kökbudak ("the licensor") and covers The Rig Buddy: the Windows
+application, its installer, its game plugin, the mobile app, their updates and their documentation ("the
+Software"). By installing or using the Software you accept this agreement. If you do not accept it, do not install
+or use the Software.
+
+1. LICENCE
+
+The licensor grants you a personal, non-exclusive, non-transferable, revocable licence to install and use the
+Software, free of charge, on computers and mobile devices you own or control, for your own use.
+
+The Software is free for now. The licensor may later offer paid versions, paid features or subscriptions. Any
+payment will only ever be asked for under terms you see and accept before you pay; it does not apply to what you
+already use for free under this agreement.
+
+2. WHAT YOU MAY NOT DO
+
+Except where the law allows it regardless of this agreement, you may not:
+- sell, rent, lend, sublicense or otherwise distribute the Software, or offer it for download anywhere other than
+  the licensor's own pages;
+- copy the Software other than to install and use it as this agreement allows;
+- modify, translate, decompile, disassemble or reverse engineer the Software, or make works based on it;
+- remove or change any copyright notice, licence text or trademark in the Software;
+- use the Software in a way that breaks the law or the rights of others.
+
+3. OWNERSHIP
+
+The Software is licensed, not sold. The licensor owns all rights in it, including its source code, which is not
+published. Everything not expressly granted in this agreement is reserved.
+
+4. OPEN-SOURCE COMPONENTS
+
+The Software includes open-source components, listed with their licences in THIRD-PARTY-NOTICES.md (beside the
+installed application and on the download page). Those components are covered by their own licences, and nothing
+in this agreement limits your rights under them.
+
+5. YOUR GAMES
+
+The Software works with Euro Truck Simulator 2 and American Truck Simulator. You need your own legitimate copy of
+the game. The Software reads your installed game's files and save games on your own computer to build its maps and
+show your data; no game content is distributed with it. The installer adds the Software's telemetry plugin to the
+games it finds, and uninstalling removes it.
+
+The Rig Buddy is not affiliated with, endorsed by or sponsored by SCS Software. Euro Truck Simulator 2 and American
+Truck Simulator are trademarks of SCS Software. All other trademarks belong to their owners.
+
+6. YOUR DATA
+
+The Software has no account and sends nothing about you, your computer or your games to the licensor or to anyone
+else. Your data stays on your computer and moves only between it and the mobile devices you connect on your own
+network. The Software goes online only to check for and download its updates, and, while you listen to the
+in-game radio, to read the song title from the radio station's stream.
+
+7. UPDATES
+
+The Software checks for updates and may download and install them. An update is covered by this agreement unless
+it comes with its own terms.
+
+8. NO WARRANTY
+
+The Software is provided "as is", without warranty of any kind, express or implied, including the warranties of
+merchantability, fitness for a particular purpose and non-infringement, to the extent the law allows. The licensor
+does not promise that the Software will be free of errors or will work with every game version, mod, device or
+network. A game update may stop the Software from working until it is updated.
+
+9. LIMITATION OF LIABILITY
+
+To the extent the law allows, the licensor is not liable for any indirect, incidental, special or consequential
+damages, or for loss of data, saves, profits or use, arising from the Software or its use, even if advised of their
+possibility. Where liability cannot be excluded, it is limited to the amount you paid for the Software, if any.
+Nothing in this agreement limits liability that cannot be limited by law.
+
+10. TERMINATION
+
+This agreement lasts until it ends. It ends automatically if you break it. You may end it at any time by
+uninstalling the Software. When it ends, you must stop using the Software and remove it. Sections 3, 4, 8, 9 and 11
+survive the end of this agreement.
+
+11. LAW AND COURTS
+
+This agreement is governed by the laws of the Republic of Türkiye. Disputes are settled by the courts of the
+Republic of Türkiye. If you are a consumer, this does not take away any protection given to you by the mandatory
+law of the country you live in.
+
+12. GENERAL
+
+If any part of this agreement is found unenforceable, the rest stays in force. The licensor may change this
+agreement for future versions of the Software; the version that comes with a release applies to that release.
+This agreement is the whole agreement between you and the licensor about the Software.
+
+This agreement is made in Turkish. The texts in other languages, this one included, are translations provided for
+convenience. If a translation differs from the Turkish text, the Turkish text prevails.
+
+Questions: through the download page, https://github.com/okokbudak/the-rig-buddy-releases

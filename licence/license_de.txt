@@ -1,0 +1,106 @@
+THE RIG BUDDY - ENDBENUTZER-LIZENZVERTRAG
+
+Copyright (C) 2026 Orhan Kökbudak. Alle Rechte vorbehalten.
+
+Dieser Vertrag wird zwischen Ihnen und Orhan Kökbudak ("der Lizenzgeber") geschlossen und gilt für The Rig Buddy:
+die Windows-Anwendung, das Installationsprogramm, das Spiel-Plugin, die mobile App, deren Updates und deren
+Dokumentation ("die Software"). Indem Sie die Software installieren oder verwenden, nehmen Sie diesen Vertrag an.
+Wenn Sie ihn nicht annehmen, installieren und verwenden Sie die Software nicht.
+
+1. LIZENZ
+
+Der Lizenzgeber gewährt Ihnen eine persönliche, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz,
+die Software kostenlos auf Computern und Mobilgeräten, die Ihnen gehören oder über die Sie verfügen, für Ihren
+eigenen Gebrauch zu installieren und zu verwenden.
+
+Die Software ist vorerst kostenlos. Der Lizenzgeber kann künftig kostenpflichtige Versionen, kostenpflichtige
+Funktionen oder Abonnements anbieten. Eine Zahlung wird nur zu Bedingungen verlangt, die Sie vor der Zahlung sehen
+und annehmen; sie gilt nicht für das, was Sie nach diesem Vertrag bereits kostenlos nutzen.
+
+2. WAS SIE NICHT TUN DÜRFEN
+
+Soweit das Gesetz es nicht unabhängig von diesem Vertrag erlaubt, dürfen Sie nicht:
+- die Software verkaufen, vermieten, verleihen, unterlizenzieren oder auf andere Weise verbreiten oder sie an
+  einem anderen Ort als den eigenen Seiten des Lizenzgebers zum Herunterladen anbieten;
+- die Software kopieren, außer um sie gemäß diesem Vertrag zu installieren und zu verwenden;
+- die Software verändern, übersetzen, dekompilieren, disassemblieren oder zurückentwickeln (Reverse Engineering)
+  oder darauf beruhende Werke erstellen;
+- Urheberrechtsvermerke, Lizenztexte oder Marken in der Software entfernen oder ändern;
+- die Software in einer Weise verwenden, die gegen das Gesetz oder die Rechte anderer verstößt.
+
+3. EIGENTUM
+
+Die Software wird lizenziert, nicht verkauft. Alle Rechte an ihr, einschließlich ihres nicht veröffentlichten
+Quellcodes, liegen beim Lizenzgeber. Alle nicht ausdrücklich in diesem Vertrag gewährten Rechte bleiben
+vorbehalten.
+
+4. OPEN-SOURCE-KOMPONENTEN
+
+Die Software enthält Open-Source-Komponenten, die mit ihren Lizenzen in THIRD-PARTY-NOTICES.md (neben der
+installierten Anwendung und auf der Download-Seite) aufgeführt sind. Für diese Komponenten gelten ihre eigenen
+Lizenzen, und nichts in diesem Vertrag schränkt Ihre Rechte aus diesen Lizenzen ein.
+
+5. IHRE SPIELE
+
+Die Software funktioniert mit Euro Truck Simulator 2 und American Truck Simulator. Sie benötigen Ihre eigene
+rechtmäßige Kopie des Spiels. Die Software liest die Dateien Ihres installierten Spiels und Ihre Spielstände auf
+Ihrem eigenen Computer, um ihre Karten zu erstellen und Ihre Daten anzuzeigen; mit ihr werden keine Spielinhalte
+verbreitet. Das Installationsprogramm fügt den gefundenen Spielen das Telemetrie-Plugin der Software hinzu; bei der
+Deinstallation wird es wieder entfernt.
+
+The Rig Buddy steht in keiner Verbindung zu SCS Software und wird von SCS Software weder unterstützt noch
+gefördert. Euro Truck Simulator 2 und American Truck Simulator sind Marken von SCS Software. Alle anderen Marken
+gehören ihren Inhabern.
+
+6. IHRE DATEN
+
+Die Software hat kein Konto und sendet nichts über Sie, Ihren Computer oder Ihre Spiele an den Lizenzgeber oder an
+Dritte. Ihre Daten bleiben auf Ihrem Computer und werden nur zwischen ihm und den Mobilgeräten übertragen, die Sie
+in Ihrem eigenen Netzwerk verbinden. Die Software geht nur online, um nach ihren Updates zu suchen und sie
+herunterzuladen, und, während Sie das Radio im Spiel hören, um den Songtitel aus dem Stream des Radiosenders zu
+lesen.
+
+7. UPDATES
+
+Die Software sucht nach Updates und kann sie herunterladen und installieren. Ein Update unterliegt diesem Vertrag,
+sofern es nicht mit eigenen Bedingungen geliefert wird.
+
+8. KEINE GEWÄHRLEISTUNG
+
+Die Software wird, soweit gesetzlich zulässig, "wie besehen" ohne ausdrückliche oder stillschweigende Gewährleistung
+jeglicher Art bereitgestellt, einschließlich der Gewährleistung der Marktgängigkeit, der Eignung für einen
+bestimmten Zweck und der Nichtverletzung von Rechten. Der Lizenzgeber sichert nicht zu, dass die Software fehlerfrei
+ist oder mit jeder Spielversion, jedem Mod, Gerät oder Netzwerk funktioniert. Ein Spiel-Update kann verhindern,
+dass die Software funktioniert, bis sie aktualisiert wird.
+
+9. HAFTUNGSBESCHRÄNKUNG
+
+Soweit gesetzlich zulässig, haftet der Lizenzgeber nicht für indirekte, zufällige, besondere oder Folgeschäden oder
+für den Verlust von Daten, Spielständen, Gewinnen oder Nutzungsmöglichkeiten, die aus der Software oder ihrer
+Verwendung entstehen, selbst wenn er auf die Möglichkeit solcher Schäden hingewiesen wurde. Wo die Haftung nicht
+ausgeschlossen werden kann, ist sie auf den Betrag beschränkt, den Sie gegebenenfalls für die Software bezahlt
+haben. Nichts in diesem Vertrag beschränkt eine Haftung, die gesetzlich nicht beschränkt werden kann.
+
+10. BEENDIGUNG
+
+Dieser Vertrag gilt, bis er endet. Er endet automatisch, wenn Sie gegen ihn verstoßen. Sie können ihn jederzeit
+beenden, indem Sie die Software deinstallieren. Mit seinem Ende müssen Sie die Verwendung der Software einstellen
+und sie entfernen. Die Abschnitte 3, 4, 8, 9 und 11 gelten über das Ende dieses Vertrags hinaus.
+
+11. ANWENDBARES RECHT UND GERICHTSSTAND
+
+Dieser Vertrag unterliegt dem Recht der Republik Türkei. Streitigkeiten werden von den Gerichten der Republik
+Türkei entschieden. Wenn Sie Verbraucher sind, nimmt Ihnen dies keinen Schutz, den Ihnen das zwingende Recht des
+Landes gewährt, in dem Sie leben.
+
+12. ALLGEMEINES
+
+Sollte eine Bestimmung dieses Vertrags nicht durchsetzbar sein, bleibt der Rest in Kraft. Der Lizenzgeber kann
+diesen Vertrag für künftige Versionen der Software ändern; für jede Version gilt der Text, der mit ihr geliefert
+wird. Dieser Vertrag ist die gesamte Vereinbarung zwischen Ihnen und dem Lizenzgeber über die Software.
+
+Dieser Vertrag wird in türkischer Sprache geschlossen. Die Texte in anderen Sprachen, einschließlich dieses, sind
+Übersetzungen, die der Einfachheit halber bereitgestellt werden. Weicht eine Übersetzung vom türkischen Text ab,
+ist der türkische Text maßgeblich.
+
+Fragen: über die Download-Seite, https://github.com/okokbudak/the-rig-buddy-releases
